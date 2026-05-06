@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — KNL Project</title>
+  <meta name="description" content="KNL Project is a couple-run web design studio in the Philippines. Personal service, honest pricing, and work we're proud of — for any kind of business." />
+  <link rel="canonical" href="https://knlproject.online/pages/about.html" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <style>
+    .page-hero {
+      padding: 10rem var(--gutter) 5rem;
+      background: var(--bg); position: relative; overflow: hidden;
+    }
+    .page-hero-blob {
+      position: absolute; top: -30%; right: -10%;
+      width: 60vw; max-width: 700px; aspect-ratio: 1;
+      border-radius: 50% 42% 58% 44% / 48% 56% 44% 52%;
+      background: radial-gradient(ellipse, #D8DCFF 0%, #C0C8FF 60%, transparent 100%);
+      opacity: 0.5; z-index: 0;
+      animation: morphBlob 12s ease-in-out infinite;
+    }
+    @keyframes morphBlob {
+      0%,100% { border-radius: 50% 42% 58% 44% / 48% 56% 44% 52%; }
+      50%      { border-radius: 42% 58% 44% 56% / 56% 44% 52% 48%; }
+    }
+    .page-hero-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .page-hero h1 { margin-bottom: 1.1rem; color: var(--navy); }
+    .page-hero .lead { max-width: 480px; }
+    .page-hero .eyebrow { margin-bottom: 1rem; }
+
+    .hero-visual { height: 440px; position: relative; }
+    /* PHOTO PLACEHOLDER */
+    .photo-frame {
+      position: absolute; left: 0; top: 0; width: 78%; height: 340px;
+      border-radius: var(--radius-lg); overflow: hidden;
+      background: var(--bg-mid); border: 1px solid var(--border);
+    }
+    .photo-frame img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .photo-placeholder {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem;
+      background: linear-gradient(135deg, var(--bg-soft) 0%, var(--lavender) 100%);
+    }
+    .photo-placeholder-icon { font-size: 3rem; opacity: 0.4; }
+    .photo-placeholder-text { font-size: 0.8rem; color: var(--t-light); font-weight: 500; text-align: center; line-height: 1.6; }
+    .vis-accent { position: absolute; right: 0; bottom: 0; width: 54%; background: var(--navy); border-radius: var(--radius); padding: 1.5rem 1.75rem; }
+    .vis-accent-num { font-family: var(--serif); font-size: 2.2rem; font-weight: 800; color: var(--white); line-height: 1; }
+    .vis-accent-label { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin-top: 0.3rem; line-height: 1.5; }
+    .vis-float { position: absolute; top: 16px; right: 12px; background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 0.8rem 1.1rem; box-shadow: var(--shadow); display: flex; align-items: center; gap: 8px; }
+    .vis-dot { width: 7px; height: 7px; border-radius: 50%; background: #3D8A5A; }
+    .vis-float-text { font-size: 0.8rem; color: var(--t-mid); font-weight: 500; }
+
+    /* story */
+    .story { padding: var(--section-v) 0; background: var(--white); }
+    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+    .story-text h2 { margin-bottom: 1.5rem; }
+    .story-text p { font-size: 0.94rem; color: var(--t-mid); line-height: 1.9; font-weight: 300; margin-bottom: 1.1rem; }
+    .story-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
+    .story-tag { font-size: 0.8rem; padding: 0.38rem 0.9rem; border-radius: 20px; border: 1px solid var(--border); color: var(--t-mid); background: var(--bg); }
+
+    .values-col { display: flex; flex-direction: column; gap: 1.25rem; padding-top: 0.5rem; }
+    .value-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; display: flex; gap: 1.1rem; align-items: flex-start; transition: transform 0.2s, box-shadow 0.2s; }
+    .value-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .value-icon { width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; background: var(--bg-mid); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+    .value-text h4 { font-family: var(--serif); font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.3rem; }
+    .value-text p { font-size: 0.84rem; color: var(--t-mid); line-height: 1.7; font-weight: 300; }
+
+    /* how we work */
+    .how { padding: var(--section-v) 0; }
+    .how-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 3rem; }
+    .how-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; transition: box-shadow 0.2s, transform 0.2s; }
+    .how-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+    .how-num { font-family: var(--serif); font-size: 2rem; font-weight: 800; color: var(--lavender); line-height: 1; margin-bottom: 0.75rem; }
+    .how-card h4 { font-family: var(--serif); font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.4rem; }
+    .how-card p { font-size: 0.84rem; color: var(--t-mid); line-height: 1.7; font-weight: 300; }
+
+    /* cta */
+    .about-cta { background: var(--navy); padding: var(--section-v) var(--gutter); text-align: center; position: relative; overflow: hidden; }
+    .about-cta::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(59,82,232,0.1); pointer-events: none; }
+    .about-cta .eyebrow { justify-content: center; color: var(--lavender); margin-bottom: 1rem; }
+    .about-cta .eyebrow::before { background: var(--lavender); }
+    .about-cta h2 { color: var(--white); margin-bottom: 1rem; }
+    .about-cta p { color: rgba(255,255,255,0.55); max-width: 440px; margin: 0 auto 2.5rem; font-size: 0.95rem; font-weight: 300; line-height: 1.8; }
+    .about-cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; position: relative; z-index: 1; }
+
+    @media (max-width: 900px) {
+      .page-hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .story-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .how-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">knl<span class="dot">.</span>project</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-blob" aria-hidden="true"></div>
+  <div class="page-hero-inner">
+    <div>
+      <p class="eyebrow reveal">About us</p>
+      <h1 class="display-xl reveal d1">Two people,<br>one <em class="accent">mission.</em></h1>
+      <p class="lead reveal d2">We're KNL Project — a couple-run web design studio based in the Philippines, building professional websites for businesses that deserve a strong online presence.</p>
+    </div>
+    <div class="hero-visual reveal-right d2" aria-hidden="true">
+      <div class="photo-frame">
+        <!--
+          TEAM PHOTO PLACEHOLDER
+          Replace this block with: 
+          Recommended: 600×680px, JPG or WebP
+        -->
+        <img src="../images/us.png" alt="KNL Project team" />
+      </div>
+      <div class="vis-accent">
+        <p class="vis-accent-num">100%</p>
+        <p class="vis-accent-label">Direct communication — always us, never an agency</p>
+      </div>
+      <div class="vis-float">
+        <span class="vis-dot"></span>
+        <span class="vis-float-text">Based in Philippines 🇵🇭</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STORY -->
+<section class="story">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-text">
+        <p class="eyebrow reveal">Our story</p>
+        <h2 class="display-lg reveal d1">Why we started<br><em class="accent">KNL Project.</em></h2>
+        <div class="reveal d2">
+          <p>We kept seeing the same problem — great businesses with no website, or a Facebook page that barely scratched the surface of what they actually offer. Amazing work, invisible online.</p>
+          <p>That's why we started KNL Project. We're a couple who love building for the web — and we decided to use that to help local businesses grow their presence in a way that's personal, affordable, and actually effective.</p>
+          <p>We don't build websites for everyone. We build them for Philippine businesses that are serious about their online presence — cafes, retail shops, service providers, professionals, and more. That focus means we've thought deeply about what a business website needs to do: build trust, communicate clearly, and convert visitors into customers.</p>
+          <p>When you work with us, you talk to us directly. No middlemen. No generic proposals. Just two people who genuinely care about your business and the work we put out.</p>
+          <div class="story-tags">
+            <span class="story-tag">Philippines-based</span>
+            <span class="story-tag">Any industry</span>
+            <span class="story-tag">7-day turnaround</span>
+            <span class="story-tag">GCash accepted</span>
+            <span class="story-tag">Personal service</span>
+            <span class="story-tag">No hidden fees</span>
+          </div>
+        </div>
+      </div>
+      <div class="values-col reveal d1">
+        <div class="value-card"><div class="value-icon">🤝</div><div class="value-text"><h4>Personal, always</h4><p>You deal with us directly — the people actually building your site. No account managers, no outsourcing.</p></div></div>
+        <div class="value-card"><div class="value-icon">⚡</div><div class="value-text"><h4>Fast & reliable</h4><p>7-day delivery from downpayment to preview link. We respect your time and stick to our commitments.</p></div></div>
+        <div class="value-card"><div class="value-icon">🎯</div><div class="value-text"><h4>Results-focused</h4><p>We build sites that do a job — attract customers, build trust, and represent your business well online.</p></div></div>
+        <div class="value-card"><div class="value-icon">📄</div><div class="value-text"><h4>Transparent pricing</h4><p>What you see in our rate sheet is what you pay. Scope changes are discussed and agreed before we move forward.</p></div></div>
+        <div class="value-card"><div class="value-icon">🔑</div><div class="value-text"><h4>You own everything</h4><p>Upon full payment, all files, logins, and assets are yours. We hand it all over with a clear document.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section class="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How we work</p>
+      <h2 class="display-lg">A process built to<br><em class="accent">protect you.</em></h2>
+      <p class="lead">Every project is structured with a proper contract, clear milestones, and you in control.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card reveal d1"><p class="how-num">01</p><h4>Written proposal first</h4><p>Before a single peso changes hands, you get a full written proposal — scope, timeline, price, what's included and what isn't. No verbal agreements.</p></div>
+      <div class="how-card reveal d2"><p class="how-num">02</p><h4>Signed service contract</h4><p>We use a real service contract that protects both parties. It covers revision limits, ownership, payment terms, and cancellation policies.</p></div>
+      <div class="how-card reveal d1"><p class="how-num">03</p><h4>You review before we launch</h4><p>You get a preview link before anything goes live. Only after your written approval do we proceed to the final payment and deployment.</p></div>
+      <div class="how-card reveal d2"><p class="how-num">04</p><h4>Full handover on launch day</h4><p>When your site goes live, you receive a handover document with every login, credential, and a basic guide for managing your site going forward.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="about-cta">
+  <p class="eyebrow reveal">Let's work together</p>
+  <h2 class="display-lg reveal d1">Ready to give your<br><em>business a proper website?</em></h2>
+  <p class="reveal d2">We're excited to hear about what you're building. Fill out our quote form — it takes 2 minutes and we'll reply within 24 hours.</p>
+  <div class="about-cta-btns reveal d3">
+    <a href="quote.html" class="btn btn-blue">Get a free quote</a>
+    <a href="services.html" class="btn btn-ghost">See our services</a>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="nav-logo">knl<span class="dot">.</span>project</a>
+      <p>A couple-run web design studio building professional websites for Philippine businesses. Personal. Fast. Honest.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Live Demos</h4>
+      <ul>
+        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
+        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
+        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="mailto:kiertlorencequimno@gmail.com">Email Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 KNL Project · All rights reserved</p>
+    <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+</body>
+</html>

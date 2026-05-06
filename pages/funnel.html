@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Your Cafe Needs a Website — KNL Project</title>
+  <meta name="description" content="Your website works 24/7, ranks on Google, and turns curious visitors into paying customers. See why every cafe in the Philippines needs one — and what it looks like." />
+  <link rel="canonical" href="https://knlproject.online/pages/funnel.html" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <style>
+    /* ── HERO ── */
+    .f-hero {
+      min-height: 88vh; padding: 9rem var(--gutter) 5rem;
+      background: var(--dark); position: relative; overflow: hidden;
+      display: flex; align-items: center;
+    }
+    .f-hero-bg { position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80') center/cover no-repeat; opacity: 0.06; }
+    .f-hero-orb {
+      position: absolute; right: -8%; top: -10%; width: 65vw; max-width: 800px; aspect-ratio: 1;
+      border-radius: 42% 58% 55% 45% / 48% 40% 60% 52%;
+      background: radial-gradient(ellipse at 40% 40%, rgba(200,169,126,0.18) 0%, rgba(92,45,14,0.25) 60%, transparent 100%);
+      animation: morphOrb 16s ease-in-out infinite;
+    }
+    @keyframes morphOrb { 0%,100% { border-radius: 42% 58% 55% 45% / 48% 40% 60% 52%; } 50% { border-radius: 55% 45% 40% 60% / 60% 52% 48% 40%; } }
+    .f-hero-inner { position: relative; z-index: 1; max-width: 760px; }
+    .f-hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(200,169,126,0.15); border: 1px solid rgba(200,169,126,0.3); border-radius: 40px; padding: 0.4rem 1.1rem 0.4rem 0.6rem; margin-bottom: 2.2rem; }
+    .f-badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sage); animation: pulse 2.5s ease-in-out infinite; }
+    @keyframes pulse { 0%,100%{box-shadow:0 0 0 3px rgba(125,148,120,0.2);}50%{box-shadow:0 0 0 8px rgba(125,148,120,0.07);} }
+    .f-hero-badge span { font-size: 0.78rem; font-weight: 500; color: var(--latte); }
+    .f-hero h1 { font-family: var(--serif); font-size: clamp(3rem, 6vw, 5.2rem); font-weight: 700; line-height: 1.1; color: var(--cream); margin-bottom: 1.5rem; }
+    .f-hero h1 em { font-style: italic; color: var(--latte); }
+    .f-hero-sub { font-size: 1.08rem; color: rgba(249,244,236,0.65); line-height: 1.85; font-weight: 300; max-width: 520px; margin-bottom: 3rem; }
+    .f-hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3.5rem; }
+    .f-stats { display: flex; gap: 2.5rem; flex-wrap: wrap; padding-top: 2.5rem; border-top: 1px dashed rgba(200,169,126,0.25); }
+    .f-stat .num { font-family: var(--serif); font-size: 2.2rem; font-weight: 700; color: var(--latte); line-height: 1; }
+    .f-stat .lbl { font-size: 0.8rem; color: rgba(249,244,236,0.5); margin-top: 0.3rem; font-weight: 300; }
+
+    /* ── FLOW ── */
+    .flow-section { background: var(--foam); padding: 5rem var(--gutter); }
+    .flow-inner { max-width: 1000px; margin: 0 auto; text-align: center; }
+    .flow-inner h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 700; color: var(--dark); margin-bottom: 0.75rem; }
+    .flow-inner .sub { font-size: 0.95rem; color: var(--t-mid); font-weight: 300; margin-bottom: 3rem; }
+    .flow-steps { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0; }
+    .flow-step { background: var(--cream); border: 1.5px solid var(--parchment); border-radius: 16px; padding: 1.4rem 1.2rem; width: 148px; text-align: center; }
+    .flow-step .fi { font-size: 1.8rem; margin-bottom: 0.6rem; }
+    .flow-step .fn { font-family: var(--serif); font-size: 0.9rem; font-weight: 600; color: var(--dark); }
+    .flow-step .fd { font-size: 0.72rem; color: var(--t-light); margin-top: 0.3rem; line-height: 1.5; }
+    .flow-step.hl { background: var(--espresso); border-color: var(--espresso); transform: scale(1.1); }
+    .flow-step.hl .fn { color: var(--latte); font-size: 1rem; }
+    .flow-step.hl .fd { color: rgba(249,244,236,0.65); }
+    .flow-arrow { font-size: 1.1rem; color: var(--latte); padding: 0 0.4rem; font-weight: 700; }
+    .flow-quote { background: var(--parchment); border-left: 3px solid var(--latte); border-radius: 0 12px 12px 0; padding: 1.2rem 1.5rem; margin: 2.5rem auto 0; max-width: 620px; font-family: var(--serif); font-size: 1.05rem; font-style: italic; color: var(--roast); line-height: 1.7; text-align: left; }
+
+    /* ── STRATEGIES ── */
+    .strategies { padding: var(--section-v) 0; }
+    .strat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+    .strat-card { background: var(--foam); border: 1px solid var(--parchment); border-radius: 20px; overflow: hidden; transition: transform 0.22s, box-shadow 0.22s; }
+    .strat-card:hover { transform: translateY(-5px); box-shadow: 0 16px 48px rgba(42,18,8,0.1); }
+    .strat-img { width: 100%; height: 180px; object-fit: cover; }
+    .strat-ph { width: 100%; height: 180px; background: var(--parchment); display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+    .strat-body { padding: 1.5rem 1.4rem; }
+    .strat-tag { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; padding: 0.3rem 0.75rem; border-radius: 40px; margin-bottom: 0.75rem; }
+    .tag-g { background: #e8f4fd; color: #1558a8; }
+    .tag-s { background: #fce8f3; color: #891456; }
+    .tag-i { background: #edf7e8; color: #2a6b12; }
+    .tag-b { background: #fdf3e0; color: #8a5a0a; }
+    .strat-body h3 { font-family: var(--serif); font-size: 1.1rem; font-weight: 600; color: var(--dark); margin-bottom: 0.5rem; }
+    .strat-body p { font-size: 0.85rem; color: var(--t-mid); line-height: 1.75; font-weight: 300; }
+    .strat-impact { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--parchment); font-size: 0.8rem; font-weight: 600; color: var(--roast); }
+    .strat-impact::before { content: '★ '; }
+
+    /* ── COMPARISON ── */
+    .compare { background: var(--dark); padding: var(--section-v) var(--gutter); position: relative; overflow: hidden; }
+    .compare::before { content: '☕'; position: absolute; font-size: 18rem; top: 50%; left: 50%; transform: translate(-50%,-50%); opacity: 0.025; pointer-events: none; }
+    .compare-inner { max-width: 940px; margin: 0 auto; }
+    .compare-inner h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 700; color: var(--cream); text-align: center; margin-bottom: 0.6rem; }
+    .compare-sub { text-align: center; color: rgba(249,244,236,0.55); font-weight: 300; margin-bottom: 3rem; font-size: 0.95rem; }
+    .cmp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .cmp-col { border-radius: 20px; padding: 2rem 1.75rem; }
+    .cmp-col.without { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); }
+    .cmp-col.with { background: var(--roast); }
+    .cmp-col h4 { font-family: var(--serif); font-size: 1rem; font-weight: 600; margin-bottom: 1.5rem; color: var(--cream); }
+    .cmp-col.without h4 { opacity: 0.6; }
+    .cmp-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 1rem; font-size: 0.87rem; color: rgba(249,244,236,0.85); font-weight: 300; line-height: 1.6; }
+    .ci { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 700; margin-top: 1px; }
+    .without .ci { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.4); }
+    .with .ci { background: rgba(249,244,236,0.2); color: var(--cream); }
+
+    /* ── TACTICS ── */
+    .tactics { padding: var(--section-v) 0; }
+    .tactics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-top: 3rem; }
+    .tactic { background: var(--foam); border: 1px solid var(--parchment); border-radius: 16px; padding: 1.4rem; display: flex; gap: 1rem; align-items: flex-start; transition: transform 0.2s, box-shadow 0.2s; }
+    .tactic:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(42,18,8,0.08); }
+    .tactic-icon { width: 42px; height: 42px; border-radius: 12px; background: var(--parchment); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+    .tactic h4 { font-family: var(--serif); font-size: 0.92rem; font-weight: 600; color: var(--dark); margin-bottom: 0.3rem; }
+    .tactic p { font-size: 0.8rem; color: var(--t-mid); line-height: 1.6; font-weight: 300; }
+
+    /* ── UPGRADE / DEMO SECTION ── */
+    .upgrade { background: var(--cream-mid, #F3EDE1); padding: var(--section-v) 0; position: relative; overflow: hidden; }
+    .upgrade::after { content: 'UPGRADE'; position: absolute; right: -2rem; top: 50%; transform: translateY(-50%) rotate(90deg); font-family: var(--serif); font-size: 9rem; font-weight: 700; color: var(--parchment); letter-spacing: 0.1em; pointer-events: none; white-space: nowrap; opacity: 0.5; }
+    .upgrade-head { margin-bottom: 3.5rem; }
+    .upgrade-head h2 { font-family: var(--serif); font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 700; color: var(--dark); margin-bottom: 0.75rem; }
+    .upgrade-head h2 em { font-style: italic; color: var(--roast); }
+    .upgrade-head p { font-size: 0.97rem; color: var(--t-mid); font-weight: 300; max-width: 560px; line-height: 1.8; }
+
+    .tier-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 4rem; }
+    .tier-card { border-radius: 24px; padding: 2rem 1.75rem; border: 1.5px solid var(--parchment); background: var(--foam); position: relative; }
+    .tier-card.premium { background: var(--espresso); border-color: var(--espresso); }
+    .tier-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--rust); margin-bottom: 0.5rem; }
+    .tier-card.premium .tier-label { color: var(--latte); }
+    .tier-card h3 { font-family: var(--serif); font-size: 1.7rem; font-weight: 700; color: var(--dark); margin-bottom: 0.4rem; }
+    .tier-card.premium h3 { color: var(--cream); }
+    .tier-price { font-size: 0.87rem; color: var(--t-mid); font-weight: 300; margin-bottom: 1.5rem; }
+    .tier-card.premium .tier-price { color: rgba(249,244,236,0.55); }
+    .tier-features { display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 1.75rem; }
+    .tf { display: flex; align-items: flex-start; gap: 10px; font-size: 0.87rem; color: var(--t-mid); font-weight: 300; line-height: 1.55; }
+    .tf-chk { width: 18px; height: 18px; border-radius: 50%; background: var(--parchment); display: flex; align-items: center; justify-content: center; font-size: 0.65rem; flex-shrink: 0; margin-top: 1px; color: var(--t-mid); }
+    .tier-card.premium .tf { color: rgba(249,244,236,0.8); }
+    .tier-card.premium .tf-chk { background: rgba(200,169,126,0.25); color: var(--latte); }
+    .tf-missing { opacity: 0.35; }
+    .tier-badge-corner { position: absolute; top: 1.4rem; right: 1.4rem; background: var(--latte); color: var(--dark); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.28rem 0.75rem; border-radius: 30px; }
+
+    .demos-head { text-align: center; margin-bottom: 2.5rem; }
+    .demos-head h3 { font-family: var(--serif); font-size: 1.8rem; font-weight: 700; color: var(--dark); margin-bottom: 0.4rem; }
+    .demos-head p { font-size: 0.9rem; color: var(--t-mid); font-weight: 300; }
+    .demo-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .demo-card-f { border-radius: 20px; overflow: hidden; border: 2px solid var(--parchment); background: var(--foam); transition: transform 0.22s, box-shadow 0.22s, border-color 0.2s; }
+    .demo-card-f:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(42,18,8,0.14); border-color: var(--latte); }
+    .demo-card-f .dth { height: 200px; background: var(--parchment); overflow: hidden; position: relative; }
+    .demo-card-f .dth iframe { width: 200%; height: 200%; transform: scale(0.5); transform-origin: top left; pointer-events: none; border: none; }
+    .d-badge { position: absolute; top: 10px; left: 10px; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.22rem 0.65rem; border-radius: 30px; }
+    .d-badge.std { background: var(--espresso); color: var(--latte); }
+    .d-badge.basic { background: var(--parchment); color: var(--roast); }
+    .demo-card-f .di { padding: 1.25rem 1.2rem; }
+    .demo-card-f .di h4 { font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--dark); margin-bottom: 0.3rem; }
+    .demo-card-f .di p { font-size: 0.8rem; color: var(--t-mid); font-weight: 300; line-height: 1.6; margin-bottom: 1rem; }
+    .demo-card-f .dl { display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; font-weight: 600; color: var(--rust); transition: gap 0.18s; }
+    .demo-card-f .dl:hover { gap: 9px; }
+    .demo-card-f .dl::after { content: '→'; }
+
+    /* ── CTA ── */
+    .f-cta { background: var(--espresso); padding: var(--section-v) var(--gutter); text-align: center; position: relative; overflow: hidden; }
+    .f-cta::before { content: ''; position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400&q=80') center/cover no-repeat; opacity: 0.05; }
+    .f-cta-inner { position: relative; z-index: 1; max-width: 620px; margin: 0 auto; }
+    .f-cta .eyebrow { justify-content: center; color: var(--latte); margin-bottom: 1.2rem; }
+    .f-cta .eyebrow::before { background: var(--latte); }
+    .f-cta h2 { font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.4rem); font-weight: 700; color: var(--cream); margin-bottom: 1rem; }
+    .f-cta h2 em { font-style: italic; color: var(--latte); }
+    .f-cta p { color: rgba(249,244,236,0.6); max-width: 420px; margin: 0 auto 2.5rem; font-size: 0.95rem; font-weight: 300; line-height: 1.8; }
+    .f-cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .cmp-grid { grid-template-columns: 1fr; }
+      .tier-grid { grid-template-columns: 1fr; }
+      .demo-cards { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .flow-steps { flex-direction: column; gap: 0.5rem; }
+      .flow-arrow { transform: rotate(90deg); }
+      .demo-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="nav" class="dark-nav">
+  <a href="../index.html" class="nav-logo">knl<span class="dot">project</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="funnel.html">Why a Website?</a></li>
+    <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="f-hero">
+  <div class="f-hero-bg" aria-hidden="true"></div>
+  <div class="f-hero-orb" aria-hidden="true"></div>
+  <div class="f-hero-inner">
+    <div class="f-hero-badge">
+      <span class="f-badge-dot"></span>
+      <span>Para sa mga may-ari ng cafe</span>
+    </div>
+    <h1>Your Website is Your<br><em>Best Salesperson.</em></h1>
+    <p class="f-hero-sub">It works 24/7, never calls in sick, and turns curious visitors into paying customers — even while you sleep.</p>
+    <div class="f-hero-actions">
+      <a href="quote.html" class="btn btn-latte">Get a free quote →</a>
+      <a href="#demos" class="btn btn-ghost">See demo sites</a>
+    </div>
+    <div class="f-stats">
+      <div class="f-stat"><div class="num">3×</div><div class="lbl">more trust with a website</div></div>
+      <div class="f-stat"><div class="num">70%</div><div class="lbl">research online before visiting</div></div>
+      <div class="f-stat"><div class="num">24/7</div><div class="lbl">always working for you</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<div class="flow-section">
+  <div class="flow-inner">
+    <p class="eyebrow reveal" style="justify-content:center">The customer journey</p>
+    <h2 class="reveal d1">How customers decide where to go</h2>
+    <p class="sub reveal d2">Every step below is a chance for your café to win — or lose — a customer.</p>
+    <div class="flow-steps reveal d2">
+      <div class="flow-step"><div class="fi">📱</div><div class="fn">Attention</div><div class="fd">Facebook, Instagram, word of mouth</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><div class="fi">🤔</div><div class="fn">Curiosity</div><div class="fd">"What do they serve? How much?"</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step hl"><div class="fi">🌐</div><div class="fn">Your Website</div><div class="fd">Where they decide</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><div class="fi">🚶</div><div class="fn">Visit</div><div class="fd">They walk in confident</div></div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><div class="fi">☕</div><div class="fn">Purchase</div><div class="fd">Revenue for your cafe</div></div>
+    </div>
+    <div class="flow-quote reveal d3">
+      A website is not the advertisement itself — it's the <strong>place where all your marketing leads</strong>, so customers stop guessing and start visiting.
+    </div>
+  </div>
+</div>
+
+<!-- 7 STRATEGIES -->
+<section class="strategies">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Strategies</p>
+      <h2 class="display-lg">7 Ways a Website Grows<br><em class="accent">Your Café</em></h2>
+      <p class="lead">Each of these turns your website from a static page into an active tool that pulls in customers.</p>
+    </div>
+    <div class="strat-grid">
+      <div class="strat-card reveal d1">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80" alt="Google search" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">🔍</div>
+        <div class="strat-body"><span class="strat-tag tag-g">Google Search</span><h3>Free Traffic from Google</h3><p>When someone searches "cafe near me" or "best coffee in Diliman," a properly built website shows up — for free. That's your next customer finding <em>you</em> instead of a competitor.</p><div class="strat-impact">Passive, ongoing stream of new customers</div></div>
+      </div>
+      <div class="strat-card reveal d2">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1617893882374-5cf56a082af8?w=600&q=80" alt="QR code" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">📲</div>
+        <div class="strat-body"><span class="strat-tag tag-i">In-Store</span><h3>QR Codes That Actually Convert</h3><p>Make the QR code lead to something worth scanning: <em>"Scan to see our secret menu"</em> or <em>"Scan to claim your free add-on."</em> Now customers have a real reason to engage.</p><div class="strat-impact">Higher engagement, upsells while they wait</div></div>
+      </div>
+      <div class="strat-card reveal d3">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600&q=80" alt="Social media" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">📸</div>
+        <div class="strat-body"><span class="strat-tag tag-s">Social Media</span><h3>Social Media → Website Funnel</h3><p>Your Facebook posts grab attention. Your website closes the deal. Instead of "Visit us today!" post: <em>"See the full menu + today's specials → [link]"</em></p><div class="strat-impact">Turns likes into walk-in customers</div></div>
+      </div>
+      <div class="strat-card reveal d1">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Cafe drinks" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">🍵</div>
+        <div class="strat-body"><span class="strat-tag tag-i">Menu Strategy</span><h3>Menu Psychology That Sells More</h3><p>On your website, you control exactly what customers see first — bestsellers, premium drinks, beautiful photos. You guide what they order before they even walk in.</p><div class="strat-impact">Higher average spend per customer</div></div>
+      </div>
+      <div class="strat-card reveal d2">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Google Maps" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">📍</div>
+        <div class="strat-body"><span class="strat-tag tag-g">Google Maps</span><h3>Google Maps + Website = More Visits</h3><p>When your café appears on Google Maps and has a website link, customers click it before deciding to visit. A website removes doubt. No website = they pick somewhere else.</p><div class="strat-impact">Converts "maybe" customers into walk-ins</div></div>
+      </div>
+      <div class="strat-card reveal d3">
+        <div class="strat-ph">🎁</div>
+        <div class="strat-body"><span class="strat-tag tag-b">Promotions</span><h3>Website-Exclusive Offers</h3><p>Create promos that only exist on your website: <em>"Show this page for a free syrup shot."</em> Now customers have a reason to visit your site regularly.</p><div class="strat-impact">Repeat visitors and loyalty without an app</div></div>
+      </div>
+      <div class="strat-card reveal d1">
+        <img class="strat-img" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&q=80" alt="Premium cafe" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="strat-ph" style="display:none">✨</div>
+        <div class="strat-body"><span class="strat-tag tag-b">Branding</span><h3>Look More Premium, Charge More</h3><p>A clean, beautiful website signals quality. Customers judge your prices against your perceived value. A polished website feels established — people are willing to pay more.</p><div class="strat-impact">Justifies higher prices, attracts quality customers</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<div class="compare">
+  <div class="compare-inner">
+    <p class="eyebrow reveal" style="justify-content:center;color:var(--latte);">The difference</p>
+    <h2 class="reveal d1">Without a Website vs. With One</h2>
+    <p class="compare-sub reveal d2">The difference shows up directly in how many customers walk through your door.</p>
+    <div class="cmp-grid reveal d2">
+      <div class="cmp-col without">
+        <h4>❌ Without a Website</h4>
+        <div class="cmp-item"><span class="ci">✕</span><span>Customers can't find your menu before visiting</span></div>
+        <div class="cmp-item"><span class="ci">✕</span><span>They rely on old photos and random reviews</span></div>
+        <div class="cmp-item"><span class="ci">✕</span><span>Google doesn't show you in local searches</span></div>
+        <div class="cmp-item"><span class="ci">✕</span><span>No central place for promos — posts get buried</span></div>
+        <div class="cmp-item"><span class="ci">✕</span><span>Looks less established than competitors</span></div>
+        <div class="cmp-item"><span class="ci">✕</span><span>Customers feel uncertain and skip the visit</span></div>
+      </div>
+      <div class="cmp-col with">
+        <h4>✓ With a Website</h4>
+        <div class="cmp-item"><span class="ci">✓</span><span>Full menu, prices, and vibe visible before visiting</span></div>
+        <div class="cmp-item"><span class="ci">✓</span><span>You control the first impression, always</span></div>
+        <div class="cmp-item"><span class="ci">✓</span><span>Appears in Google searches — free ongoing traffic</span></div>
+        <div class="cmp-item"><span class="ci">✓</span><span>One clean hub for all promos and announcements</span></div>
+        <div class="cmp-item"><span class="ci">✓</span><span>Looks premium — supports higher pricing</span></div>
+        <div class="cmp-item"><span class="ci">✓</span><span>Customers arrive confident and ready to order</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUICK TACTICS -->
+<section class="tactics">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Quick Wins</p>
+      <h2 class="display-lg">Tactics You Can Start <em class="accent">This Week</em></h2>
+      <p class="lead">Small changes that connect your website to how customers already behave.</p>
+    </div>
+    <div class="tactics-grid">
+      <div class="tactic reveal d1"><div class="tactic-icon">📦</div><div><h4>QR on Takeout Packaging</h4><p>"Order faster next time" — brings them back</p></div></div>
+      <div class="tactic reveal d2"><div class="tactic-icon">🪑</div><div><h4>QR on Every Table</h4><p>"Browse full menu while you wait"</p></div></div>
+      <div class="tactic reveal d3"><div class="tactic-icon">🤫</div><div><h4>Hidden Menu Page</h4><p>Secret drinks only on your website — creates buzz</p></div></div>
+      <div class="tactic reveal d1"><div class="tactic-icon">📅</div><div><h4>Events Hub</h4><p>Live music, seasonal drinks — all in one clean place</p></div></div>
+      <div class="tactic reveal d2"><div class="tactic-icon">🤝</div><div><h4>Local Partner Perks</h4><p>List deals with gyms or coworking spaces nearby</p></div></div>
+      <div class="tactic reveal d3"><div class="tactic-icon">⭐</div><div><h4>Showcase Reviews</h4><p>Your best testimonials, where you control them</p></div></div>
+      <div class="tactic reveal d1"><div class="tactic-icon">📧</div><div><h4>Collect Emails</h4><p>"Get updates on new drinks" — market to them later</p></div></div>
+      <div class="tactic reveal d2"><div class="tactic-icon">🍔</div><div><h4>Link Delivery Apps</h4><p>GrabFood, Foodpanda — less friction, more orders</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- UPGRADE + DEMOS -->
+<section class="upgrade" id="demos">
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="upgrade-head reveal">
+      <p class="eyebrow">Choose your package</p>
+      <h2>Start Simple.<br><em>Scale When You're Ready.</em></h2>
+      <p>Both packages give your cafe a real online presence. The Standard package gives you the full experience — multi-page, menu-integrated, and built to convert.</p>
+    </div>
+
+    <div class="tier-grid">
+      <div class="tier-card reveal d1">
+        <div class="tier-label">Entry Level</div>
+        <h3>Basic</h3>
+        <p class="tier-price">Single-page · Starting PHP 10,000</p>
+        <div class="tier-features">
+          <div class="tf"><span class="tf-chk">✓</span><span>Up to 4 pages (Home, About, Menu, Contact)</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Hero, about, menu preview, contact section</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Mobile-responsive design</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Google Maps embed + SEO basics</span></div>
+          <div class="tf tf-missing"><span class="tf-chk">—</span><span>Separate menu / gallery pages</span></div>
+          <div class="tf tf-missing"><span class="tf-chk">—</span><span>Google Search Console setup</span></div>
+        </div>
+        <a href="quote.html" class="btn btn-outline" style="width:100%;justify-content:center">Get Basic</a>
+      </div>
+      <div class="tier-card premium reveal d2">
+        <span class="tier-badge-corner">Most Popular</span>
+        <div class="tier-label">Full Experience</div>
+        <h3>Standard</h3>
+        <p class="tier-price">Multi-page · Starting PHP 15,000</p>
+        <div class="tier-features">
+          <div class="tf"><span class="tf-chk">✓</span><span>Up to 8 pages including all Basic pages</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Dedicated menu page with photos &amp; categories</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Google Maps + enhanced local SEO</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Gallery / vibe showcase</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Enhanced SEO + Google Search Console</span></div>
+          <div class="tf"><span class="tf-chk">✓</span><span>Social media funnel integration</span></div>
+        </div>
+        <a href="quote.html" class="btn btn-latte" style="width:100%;justify-content:center">Get Standard</a>
+      </div>
+    </div>
+
+    <div class="demos-head reveal">
+      <h3>See It Live — Three Real Demos</h3>
+      <p>Click any demo to open the full site in your browser.</p>
+    </div>
+    <div class="demo-cards">
+      <div class="demo-card-f reveal d1">
+        <div class="dth"><iframe src="https://preselle.github.io/demostandards1/" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span class="d-badge std">Standard</span></div>
+        <div class="di"><h4>Standard Demo — Style A</h4><p>Full multi-page layout, dedicated menu, gallery, and contact page.</p><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener" class="dl">View demo</a></div>
+      </div>
+      <div class="demo-card-f reveal d2">
+        <div class="dth"><iframe src="https://preselle.github.io/demostandards2/" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span class="d-badge std">Standard</span></div>
+        <div class="di"><h4>Standard Demo — Style B</h4><p>Different aesthetic direction. Same full structure, different brand feel.</p><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener" class="dl">View demo</a></div>
+      </div>
+      <div class="demo-card-f reveal d3">
+        <div class="dth"><iframe src="https://preselle.github.io/ElleCoffee/" loading="lazy" tabindex="-1" aria-hidden="true"></iframe><span class="d-badge basic">Basic</span></div>
+        <div class="di"><h4>Basic Demo — Elle Coffee</h4><p>Single-page layout covering all the essentials. Clean, fast, and effective.</p><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener" class="dl">View demo</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="f-cta">
+  <div class="f-cta-inner">
+    <p class="eyebrow reveal">Let's build it</p>
+    <h2 class="reveal d1">Ready to give your cafe<br><em>a proper website?</em></h2>
+    <p class="reveal d2">Fill out our quote form — takes 2 minutes and we'll reply within 24 hours.</p>
+    <div class="f-cta-btns reveal d3">
+      <a href="quote.html" class="btn btn-latte">Get a free quote →</a>
+      <a href="about.html" class="btn btn-ghost">About KNL Project</a>
+    </div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="nav-logo">knl<span class="dot">project</span></a>
+      <p>A couple-run web design studio building beautiful websites for Philippine cafes. Personal. Fast. Professional.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="funnel.html">Why a Website?</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Live Demos</h4>
+      <ul>
+        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
+        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
+        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic (Elle Coffee)</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="mailto:kiertlorencequimno@gmail.com">Email Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 KNL Project · All rights reserved</p>
+    <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+</body>
+</html>

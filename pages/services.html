@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services & Pricing — KNL Project</title>
+  <meta name="description" content="KNL Project web design packages starting at PHP 15,000. Custom design, mobile-ready, SEO foundation, contact form. Standard package from PHP 22,000 with full features." />
+  <meta name="keywords" content="web design pricing Philippines, website cost Philippines, web design packages Philippines" />
+  <link rel="canonical" href="https://knlproject.online/pages/services.html" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <style>
+    .page-hero {
+      padding: 10rem var(--gutter) 5rem;
+      background: var(--navy); position: relative; overflow: hidden;
+    }
+    .page-hero::before {
+      content: 'Services';
+      position: absolute; right: -2rem; bottom: -2rem;
+      font-family: var(--serif); font-size: 12rem; font-weight: 800;
+      color: rgba(59,82,232,0.06); white-space: nowrap; pointer-events: none; line-height: 1;
+    }
+    .page-hero-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
+    .page-hero .eyebrow { color: var(--lavender); margin-bottom: 1rem; }
+    .page-hero .eyebrow::before { background: var(--lavender); }
+    .page-hero h1 { color: var(--white); margin-bottom: 1.1rem; }
+    .page-hero .lead { color: rgba(255,255,255,0.55); max-width: 560px; }
+
+    /* packages */
+    .pkgs { padding: var(--section-v) 0; }
+    .pkg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; margin-top: 3.5rem; }
+    .pkg-card { border-radius: var(--radius-lg); padding: 2.5rem 2.25rem; position: relative; transition: transform 0.25s, box-shadow 0.25s; }
+    .pkg-card:hover { transform: translateY(-4px); }
+    .pkg-card.basic { background: var(--white); border: 1.5px solid var(--border); }
+    .pkg-card.basic:hover { box-shadow: var(--shadow-md); }
+    .pkg-card.standard { background: var(--navy); }
+    .pkg-badge { position: absolute; top: -1px; right: 2rem; background: var(--blue); color: var(--white); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.9rem; border-radius: 0 0 12px 12px; }
+    .pkg-name { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .pkg-card.basic .pkg-name { color: var(--navy); }
+    .pkg-card.standard .pkg-name { color: var(--white); }
+    .pkg-tagline { font-size: 0.88rem; font-weight: 300; line-height: 1.65; margin-bottom: 1.75rem; }
+    .pkg-card.basic .pkg-tagline { color: var(--t-mid); }
+    .pkg-card.standard .pkg-tagline { color: rgba(255,255,255,0.55); }
+    .pkg-price { font-family: var(--serif); font-size: 2.8rem; font-weight: 800; line-height: 1; margin-bottom: 0.25rem; }
+    .pkg-card.basic .pkg-price { color: var(--blue); }
+    .pkg-card.standard .pkg-price { color: var(--white); }
+    .pkg-range { font-size: 0.8rem; margin-bottom: 1.75rem; }
+    .pkg-card.basic .pkg-range { color: var(--t-light); }
+    .pkg-card.standard .pkg-range { color: rgba(255,255,255,0.4); }
+    .pkg-div { height: 1px; margin-bottom: 1.75rem; }
+    .pkg-card.basic .pkg-div { background: var(--border); }
+    .pkg-card.standard .pkg-div { background: rgba(255,255,255,0.1); }
+    .pkg-list { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 2rem; }
+    .pkg-list li { display: flex; align-items: flex-start; gap: 0.65rem; font-size: 0.88rem; font-weight: 300; }
+    .pkg-card.basic .pkg-list li { color: var(--t-mid); }
+    .pkg-card.standard .pkg-list li { color: rgba(255,255,255,0.75); }
+    .chk { flex-shrink: 0; margin-top: 1px; color: var(--blue); font-weight: 600; }
+    .pkg-card.standard .chk { color: var(--blue-light); }
+    .pkg-btn { display: block; text-align: center; border-radius: 50px; font-family: var(--sans); font-weight: 600; font-size: 0.9rem; padding: 0.88rem; transition: all 0.2s; cursor: pointer; }
+    .pkg-card.basic .pkg-btn { border: 1.5px solid var(--navy); color: var(--navy); background: transparent; }
+    .pkg-card.basic .pkg-btn:hover { background: var(--navy); color: var(--white); }
+    .pkg-card.standard .pkg-btn { background: var(--blue); color: var(--white); border: none; }
+    .pkg-card.standard .pkg-btn:hover { background: var(--blue-mid); }
+
+    /* demos strip */
+    .demos-strip { background: var(--bg-soft); padding: 4rem var(--gutter); }
+    .demos-strip-inner { max-width: 1200px; margin: 0 auto; }
+    .demos-strip h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 700; color: var(--navy); text-align: center; margin-bottom: 0.75rem; }
+    .demos-strip .eyebrow { justify-content: center; display: flex; }
+    .demos-strip p.sub { text-align: center; color: var(--t-mid); font-weight: 300; margin-bottom: 2.5rem; font-size: 0.95rem; }
+    .demo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .demo-tile { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
+    .demo-tile:hover { border-color: var(--blue); transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .demo-tile-thumb { height: 160px; background: var(--bg-mid); overflow: hidden; position: relative; }
+    .demo-tile-thumb iframe { width: 200%; height: 200%; transform: scale(0.5); transform-origin: top left; pointer-events: none; border: none; }
+    .demo-tile-badge { position: absolute; top: 8px; left: 8px; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 20px; }
+    .badge-s { background: var(--blue); color: var(--white); }
+    .badge-b { background: var(--lavender); color: var(--navy); }
+    .demo-tile-body { padding: 1.1rem 1.1rem 1.25rem; }
+    .demo-tile-body h4 { font-family: var(--serif); font-size: 0.95rem; font-weight: 700; color: var(--navy); margin-bottom: 0.25rem; }
+    .demo-tile-body p { font-size: 0.78rem; color: var(--t-mid); font-weight: 300; line-height: 1.55; margin-bottom: 0.75rem; }
+    .demo-tile-link { font-size: 0.78rem; font-weight: 600; color: var(--blue); display: inline-flex; align-items: center; gap: 5px; transition: gap 0.18s; }
+    .demo-tile-link:hover { gap: 9px; }
+    .demo-tile-link::after { content: '→'; }
+
+    /* payment terms */
+    .terms { padding: 3rem 0 var(--section-v); }
+    .terms-inner { background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 2.5rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .term-item h4 { font-family: var(--serif); font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.4rem; }
+    .term-item p { font-size: 0.84rem; color: var(--t-mid); line-height: 1.7; font-weight: 300; }
+
+    /* add-ons */
+    .addons { padding: var(--section-v) 0; background: var(--white); }
+    .addons-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 3rem; }
+    .addon-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+    .addon-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--border-mid); }
+    .addon-name { font-family: var(--serif); font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.2rem; }
+    .addon-price { font-family: var(--serif); font-size: 1.4rem; font-weight: 800; color: var(--blue); margin-bottom: 0.4rem; }
+    .addon-desc { font-size: 0.82rem; color: var(--t-mid); line-height: 1.65; font-weight: 300; }
+
+    /* what we need */
+    .intake { padding: var(--section-v) 0; }
+    .intake-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 3rem; }
+    .intake-card { border: 1.5px dashed var(--border); border-radius: var(--radius); padding: 1.5rem; background: var(--white); }
+    .intake-num { font-size: 0.8rem; color: var(--blue); margin-bottom: 0.5rem; font-weight: 700; font-family: var(--serif); letter-spacing: 0.05em; }
+    .intake-card h4 { font-size: 0.95rem; font-weight: 600; color: var(--navy); margin-bottom: 0.35rem; }
+    .intake-card p { font-size: 0.82rem; color: var(--t-mid); line-height: 1.65; font-weight: 300; }
+
+    .cta-strip { background: var(--blue); padding: 3.5rem var(--gutter); text-align: center; }
+    .cta-strip .eyebrow { justify-content: center; color: var(--lavender); margin-bottom: 1rem; }
+    .cta-strip .eyebrow::before { background: var(--lavender); }
+    .cta-strip h2 { color: var(--white); margin-bottom: 0.75rem; }
+    .cta-strip p { color: rgba(255,255,255,0.65); font-weight: 300; max-width: 440px; margin: 0 auto 2rem; font-size: 0.95rem; }
+
+    @media (max-width: 900px) {
+      .pkg-grid { grid-template-columns: 1fr; max-width: 520px; }
+      .terms-inner { grid-template-columns: 1fr 1fr; }
+      .addons-grid { grid-template-columns: 1fr 1fr; }
+      .intake-grid { grid-template-columns: 1fr 1fr; }
+      .demo-row { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    }
+    @media (max-width: 600px) {
+      .terms-inner { grid-template-columns: 1fr; }
+      .addons-grid { grid-template-columns: 1fr; }
+      .intake-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="nav" class="dark-nav">
+  <a href="../index.html" class="nav-logo">knl<span class="dot">.</span>project</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <p class="eyebrow reveal">Services & Pricing</p>
+    <h1 class="display-xl reveal d1">What we build.<br><em>What it costs.</em></h1>
+    <p class="lead reveal d2">Simple packages, honest prices, and no surprises. Everything your business needs to establish a strong online presence.</p>
+  </div>
+</header>
+
+<!-- PACKAGES -->
+<section class="pkgs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Packages</p>
+      <h2 class="display-lg">Two packages.<br><em class="accent">One clear goal.</em></h2>
+      <p class="lead">Pick the package that fits your business. Both include everything you need to launch professionally.</p>
+    </div>
+    <div class="pkg-grid">
+
+      <div class="pkg-card basic reveal">
+        <p class="pkg-name">Basic Package</p>
+        <p class="pkg-tagline">A clean, professional site to establish your business online — fast and focused.</p>
+        <p class="pkg-price">PHP 15,000</p>
+        <p class="pkg-range">up to PHP 20,000 depending on scope</p>
+        <div class="pkg-div"></div>
+        <ul class="pkg-list">
+          <li><span class="chk">✓</span> Custom design tailored to your brand</li>
+          <li><span class="chk">✓</span> Up to 4 pages (Home, About, Services, Contact)</li>
+          <li><span class="chk">✓</span> Mobile-responsive layout</li>
+          <li><span class="chk">✓</span> Contact form (sends directly to your email)</li>
+          <li><span class="chk">✓</span> Google Maps embed</li>
+          <li><span class="chk">✓</span> Basic SEO setup (title, meta, alt tags)</li>
+          <li><span class="chk">✓</span> SSL setup and domain connection</li>
+          <li><span class="chk">✓</span> Full file and credential handover</li>
+          <li><span class="chk">✓</span> 3 rounds of revisions</li>
+          <li><span class="chk">✓</span> 7-business-day delivery</li>
+        </ul>
+        <a href="quote.html" class="pkg-btn">Get started</a>
+      </div>
+
+      <div class="pkg-card standard reveal d1">
+        <span class="pkg-badge">Most Popular</span>
+        <p class="pkg-name">Standard Package</p>
+        <p class="pkg-tagline">Everything in Basic, plus the features that turn your website into a lead-generating machine.</p>
+        <p class="pkg-price">PHP 22,000</p>
+        <p class="pkg-range">up to PHP 30,000 depending on scope</p>
+        <div class="pkg-div"></div>
+        <ul class="pkg-list">
+          <li><span class="chk">✓</span> Everything in the Basic Package</li>
+          <li><span class="chk">✓</span> Up to 8 pages including all Basic pages</li>
+          <li><span class="chk">✓</span> Full photo gallery / portfolio showcase</li>
+          <li><span class="chk">✓</span> Dedicated services or products page</li>
+          <li><span class="chk">✓</span> Google Maps + enhanced local SEO</li>
+          <li><span class="chk">✓</span> Social media integration</li>
+          <li><span class="chk">✓</span> Google Search Console setup</li>
+          <li><span class="chk">✓</span> Sitemap and robots.txt</li>
+          <li><span class="chk">✓</span> 1 custom feature page (menu, booking, etc.)</li>
+          <li><span class="chk">✓</span> Priority delivery (7 business days)</li>
+          <li><span class="chk">✓</span> 5 rounds of revisions</li>
+        </ul>
+        <a href="quote.html" class="pkg-btn">Get started</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LIVE DEMOS -->
+<div class="demos-strip">
+  <div class="demos-strip-inner">
+    <div class="section-head reveal">
+      <p class="eyebrow">See it live</p>
+      <h2>Real sites, real quality.</h2>
+      <p class="sub lead">Three demo sites — two Standard, one Basic. Click to open the full experience.</p>
+    </div>
+    <div class="demo-row">
+      <div class="demo-tile reveal d1">
+        <div class="demo-tile-thumb">
+          <iframe src="https://preselle.github.io/demostandards1/" title="Standard Demo A" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="demo-tile-badge badge-s">Standard</span>
+        </div>
+        <div class="demo-tile-body">
+          <h4>Standard Demo — Style A</h4>
+          <p>Multi-page layout with full gallery and content sections.</p>
+          <a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener" class="demo-tile-link">View live</a>
+        </div>
+      </div>
+      <div class="demo-tile reveal d2">
+        <div class="demo-tile-thumb">
+          <iframe src="https://preselle.github.io/demostandards2/" title="Standard Demo B" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="demo-tile-badge badge-s">Standard</span>
+        </div>
+        <div class="demo-tile-body">
+          <h4>Standard Demo — Style B</h4>
+          <p>Same structure, different aesthetic direction.</p>
+          <a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener" class="demo-tile-link">View live</a>
+        </div>
+      </div>
+      <div class="demo-tile reveal d3">
+        <div class="demo-tile-thumb">
+          <iframe src="https://preselle.github.io/ElleCoffee/" title="Basic Demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="demo-tile-badge badge-b">Basic</span>
+        </div>
+        <div class="demo-tile-body">
+          <h4>Basic Demo — Elle Coffee</h4>
+          <p>Single-page, clean, focused, and fast-loading.</p>
+          <a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener" class="demo-tile-link">View live</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAYMENT TERMS -->
+<section class="terms">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Payment terms</p>
+      <h2 class="display-lg">Structured to<br><em class="accent">protect you.</em></h2>
+    </div>
+    <div class="terms-inner reveal">
+      <div class="term-item">
+        <h4>50% Downpayment</h4>
+        <p>Project starts after the downpayment is confirmed via GCash. No hidden charges at this stage.</p>
+      </div>
+      <div class="term-item">
+        <h4>Preview Before Final Payment</h4>
+        <p>You get a full preview link before the remaining 50% is due. No approval = no payment.</p>
+      </div>
+      <div class="term-item">
+        <h4>Full Handover on Launch</h4>
+        <p>Upon final payment, you receive every file, login, and credential — all yours, forever.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADD-ONS -->
+<section class="addons">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Add-ons</p>
+      <h2 class="display-lg">Extras available<br><em class="accent">on request.</em></h2>
+      <p class="lead">Need something beyond the packages? These can be added to any project.</p>
+    </div>
+    <div class="addons-grid">
+      <div class="addon-card reveal d1">
+        <p class="addon-name">Logo Design</p>
+        <p class="addon-price">PHP 2,000+</p>
+        <p class="addon-desc">A clean, professional logo designed to match your site's identity and brand.</p>
+      </div>
+      <div class="addon-card reveal d2">
+        <p class="addon-name">Content Writing</p>
+        <p class="addon-price">PHP 1,500+</p>
+        <p class="addon-desc">Don't have copy ready? We'll write clear, professional page content for you.</p>
+      </div>
+      <div class="addon-card reveal d3">
+        <p class="addon-name">Monthly Maintenance</p>
+        <p class="addon-price">PHP 1,500/mo</p>
+        <p class="addon-desc">Content updates, minor edits, and technical checks on a monthly retainer.</p>
+      </div>
+      <div class="addon-card reveal d1">
+        <p class="addon-name">Extra Page</p>
+        <p class="addon-price">PHP 1,500/page</p>
+        <p class="addon-desc">Need more pages beyond your package? Add them at a flat rate per page.</p>
+      </div>
+      <div class="addon-card reveal d2">
+        <p class="addon-name">Booking Integration</p>
+        <p class="addon-price">PHP 2,500+</p>
+        <p class="addon-desc">Embed a booking or reservation system connected to your calendar.</p>
+      </div>
+      <div class="addon-card reveal d3">
+        <p class="addon-name">Rush Delivery</p>
+        <p class="addon-price">PHP 2,000</p>
+        <p class="addon-desc">Need it faster? Rush delivery gets your preview link in 3–4 business days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE NEED FROM YOU -->
+<section class="intake">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">To get started</p>
+      <h2 class="display-lg">What we need<br><em class="accent">from you.</em></h2>
+      <p class="lead">To build your site, we'll ask you to prepare a few things before kickoff.</p>
+    </div>
+    <div class="intake-grid">
+      <div class="intake-card reveal d1">
+        <p class="intake-num">01 ·</p>
+        <h4>Your content</h4>
+        <p>Text for each page — your story, services, contact info. We'll guide you with a simple brief.</p>
+      </div>
+      <div class="intake-card reveal d2">
+        <p class="intake-num">02 ·</p>
+        <h4>Photos & assets</h4>
+        <p>Photos of your business, products, or team. Stock photos can be sourced if needed.</p>
+      </div>
+      <div class="intake-card reveal d3">
+        <p class="intake-num">03 ·</p>
+        <h4>Domain access</h4>
+        <p>Login to your domain registrar (e.g., Namecheap, GoDaddy) so we can connect your site.</p>
+      </div>
+      <div class="intake-card reveal d1">
+        <p class="intake-num">04 ·</p>
+        <h4>Brand references</h4>
+        <p>Colors, fonts, or inspiration sites you like. Even rough examples are helpful.</p>
+      </div>
+      <div class="intake-card reveal d2">
+        <p class="intake-num">05 ·</p>
+        <h4>Logo (if you have one)</h4>
+        <p>In PNG or SVG format with a transparent background if possible. We can help if you don't have one.</p>
+      </div>
+      <div class="intake-card reveal d3">
+        <p class="intake-num">06 ·</p>
+        <h4>Hosting preference</h4>
+        <p>We'll recommend free or affordable hosting options. Or use your own — we're flexible.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <p class="eyebrow reveal">Let's talk</p>
+  <h2 class="display-md reveal d1">Ready to get your<br>business online?</h2>
+  <p class="reveal d2">Fill out our quote form — it takes 2 minutes and we'll reply within 24 hours.</p>
+  <div class="reveal d3">
+    <a href="quote.html" class="btn btn-lavender">Get a free quote</a>
+  </div>
+</div>
+
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="nav-logo">knl<span class="dot">.</span>project</a>
+      <p>A couple-run web design studio building professional websites for Philippine businesses. Personal. Fast. Honest.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Live Demos</h4>
+      <ul>
+        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
+        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
+        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="mailto:kiertlorencequimno@gmail.com">Email Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 KNL Project · All rights reserved</p>
+    <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
+  </div>
+</footer>
+
+<script src="../js/global.js"></script>
+</body>
+</html>
