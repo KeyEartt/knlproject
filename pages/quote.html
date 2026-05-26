@@ -48,7 +48,7 @@
     .ql-left .lead { color: rgba(255,255,255,0.5); margin-bottom: 2.5rem; }
     .ql-perks { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; margin-bottom: 3rem; }
     .ql-perks li { display: flex; align-items: flex-start; gap: 0.85rem; font-size: 0.9rem; color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.6; }
-    .perk-icon { width: 28px; height: 28px; border-radius: 8px; background: rgba(59,82,232,0.18); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; flex-shrink: 0; margin-top: 1px; }
+    .perk-icon { width: 28px; height: 28px; border-radius: 8px; background: rgba(59,82,232,0.18); color: var(--blue-light); display: flex; align-items: center; justify-content: center; font-size: 0.78rem; flex-shrink: 0; margin-top: 1px; }
 
     .ql-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
     .ql-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.07); border-radius: 14px; padding: 1.1rem 1.25rem; }
@@ -121,6 +121,7 @@
     <li><a href="services.html">Services</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html">Projects</a></li>
+    <li><a href="faq.html">FAQ</a></li>
     <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
   </ul>
   <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
@@ -137,24 +138,24 @@
       <h1 class="display-lg">Let's build<br>something great.</h1>
       <p class="lead">Tell us about your business. We'll get back to you within 24 hours with a tailored quote — no commitment, no pressure.</p>
       <ul class="ql-perks">
-        <li><span class="perk-icon">✓</span> Free, no-obligation quote</li>
-        <li><span class="perk-icon">💬</span> Direct reply from us — not a bot</li>
-        <li><span class="perk-icon">⚡</span> Response within 24 hours</li>
-        <li><span class="perk-icon">📄</span> Full written proposal before any payment</li>
-        <li><span class="perk-icon">🔒</span> Signed contract before we start</li>
+        <li><span class="perk-icon"><i class="fa-solid fa-check"></i></span> Free, no-obligation quote</li>
+        <li><span class="perk-icon"><i class="fa-solid fa-comment"></i></span> Direct reply from us — not a bot</li>
+        <li><span class="perk-icon"><i class="fa-solid fa-bolt"></i></span> Response within 24 hours</li>
+        <li><span class="perk-icon"><i class="fa-solid fa-file-lines"></i></span> Full written proposal before any payment</li>
+        <li><span class="perk-icon"><i class="fa-solid fa-lock"></i></span> Signed contract before we start</li>
       </ul>
       <div class="ql-cards">
         <div class="ql-card">
+          <p class="ql-card-num">PHP 0</p>
+          <p class="ql-card-label">Build fee with Care Plan</p>
+        </div>
+        <div class="ql-card">
+          <p class="ql-card-num">PHP 1.5k/mo</p>
+          <p class="ql-card-label">Free Bundle starts at</p>
+        </div>
+        <div class="ql-card">
           <p class="ql-card-num">PHP 15k</p>
-          <p class="ql-card-label">Basic package starts at</p>
-        </div>
-        <div class="ql-card">
-          <p class="ql-card-num">7 days</p>
-          <p class="ql-card-label">Standard delivery time</p>
-        </div>
-        <div class="ql-card">
-          <p class="ql-card-num">PHP 22k</p>
-          <p class="ql-card-label">Standard package starts at</p>
+          <p class="ql-card-label">Pay-once Basic starts at</p>
         </div>
         <div class="ql-card">
           <p class="ql-card-num">24 hrs</p>
@@ -215,8 +216,14 @@
             <label for="package">Package You're Interested In *</label>
             <select id="package" name="package" required>
               <option value="" disabled selected>Select a package</option>
-              <option>Basic (PHP 15,000–20,000)</option>
-              <option>Standard (PHP 22,000–30,000)</option>
+              <optgroup label="Free Bundle (No Build Fee)">
+                <option>Free Basic Website — PHP 1,500/month, 12-month minimum</option>
+                <option>Free Standard Website — PHP 2,500/month, 12-month minimum</option>
+              </optgroup>
+              <optgroup label="Pay Once (One-Time Build)">
+                <option>Basic (PHP 15,000–20,000)</option>
+                <option>Standard (PHP 22,000–30,000)</option>
+              </optgroup>
               <option>Not sure yet — need guidance</option>
             </select>
           </div>
@@ -250,6 +257,45 @@
     </div>
   </div>
 </div>
+
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="nav-logo">knl<span class="dot">.</span>project</a>
+      <p>A couple-run web design studio building professional websites for Philippine businesses. Personal. Fast. Honest.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="quote.html">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Client Work</h4>
+      <ul>
+        <li><a href="https://aura.knlproject.online" target="_blank" rel="noopener">Aura</a></li>
+        <li><a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener">Gym</a></li>
+        <li><a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener">Decode Cafe</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="quote.html">Get a Quote</a></li>
+        <li><a href="mailto:kiertlorencequimno@gmail.com">Email Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 KNL Project · All rights reserved</p>
+    <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
+  </div>
+</footer>
 
 <script src="../js/global.js"></script>
 <script>

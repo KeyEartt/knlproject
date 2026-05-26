@@ -118,14 +118,14 @@
     .marquee-track:hover { animation-play-state: paused; }
     @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     .ind-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.84rem; font-weight: 500; color: var(--t-mid); padding: 0.4rem 1rem; background: var(--bg); border-radius: 40px; border: 1px solid var(--border); flex-shrink: 0; }
-    .ind-tag .ind-icon { font-size: 1rem; }
+    .ind-tag .ind-icon { font-size: 0.85rem; color: var(--blue); width: 16px; text-align: center; }
 
     /* ── SERVICES ── */
     .services { padding: var(--section-v) 0; }
     .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
     .svc-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.75rem; transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s; }
     .svc-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--border-mid); }
-    .svc-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--bg-soft); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; margin-bottom: 1.1rem; }
+    .svc-icon { width: 44px; height: 44px; border-radius: 12px; background: var(--bg-soft); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; color: var(--blue); margin-bottom: 1.1rem; }
     .svc-card h3 { font-family: var(--serif); font-size: 1.02rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
     .svc-card p { font-size: 0.87rem; color: var(--t-mid); line-height: 1.75; font-weight: 300; }
 
@@ -161,7 +161,18 @@
 
     /* ── TRUST ── */
     .trust { padding: var(--section-v) 0; }
-    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem; }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials { padding: var(--section-v) 0; background: var(--bg-soft); }
+    .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
+    .testi-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 2rem 1.75rem; transition: transform 0.22s, box-shadow 0.22s; }
+    .testi-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .testi-stars { font-size: 0.95rem; letter-spacing: 3px; color: #E6A817; margin-bottom: 1.1rem; }
+    .testi-quote { font-size: 0.9rem; color: var(--t-mid); line-height: 1.9; font-weight: 300; margin-bottom: 1.5rem; font-style: italic; }
+    .testi-author strong { display: block; font-family: var(--serif); font-size: 0.92rem; font-weight: 700; color: var(--navy); margin-bottom: 0.15rem; }
+    .testi-author span { font-size: 0.78rem; color: var(--t-light); font-weight: 300; }
+    .testi-note { text-align: center; font-size: 0.78rem; color: var(--t-light); margin-top: 2rem; font-weight: 300; font-style: italic; }
     .trust-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 2.5rem 2rem; text-align: center; }
     .trust-num { font-family: var(--serif); font-size: 3.5rem; font-weight: 800; color: var(--blue); line-height: 1; margin-bottom: 0.75rem; }
     .trust-card h4 { font-family: var(--serif); font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
@@ -185,12 +196,14 @@
       .proc-track::before { display: none; }
       .proj-grid { grid-template-columns: 1fr 1fr; }
       .trust-grid { grid-template-columns: 1fr 1fr; }
+      .testi-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 600px) {
       .svc-grid { grid-template-columns: 1fr; }
       .proc-track { grid-template-columns: 1fr; }
       .proj-grid { grid-template-columns: 1fr; }
       .trust-grid { grid-template-columns: 1fr; }
+      .testi-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -203,6 +216,7 @@
     <li><a href="pages/services.html">Services</a></li>
     <li><a href="pages/about.html">About</a></li>
     <li><a href="pages/projects.html">Projects</a></li>
+    <li><a href="pages/faq.html">FAQ</a></li>
     <li><a href="pages/quote.html" class="nav-cta">Get a Quote</a></li>
   </ul>
   <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
@@ -221,9 +235,10 @@
     </div>
     <h1 class="display-xl reveal">Your business,<br><em class="accent">but online.</em></h1>
     <p class="hero-sub reveal d1">We build professional, custom websites for businesses in the Philippines — designed to grow your online presence and convert visitors into customers.</p>
+    <p class="reveal d1" style="font-size:0.93rem;color:var(--t-mid);font-weight:300;max-width:480px;margin-top:-2rem;margin-bottom:2.75rem">Or get your website built <strong style="color:var(--navy);font-weight:700">free</strong> — starting at <a href="pages/services.html" style="color:var(--blue);font-weight:600;border-bottom:1px solid rgba(59,82,232,0.4)">PHP 1,500/mo</a>.</p>
     <div class="hero-actions reveal d2">
       <a href="pages/quote.html" class="btn btn-navy">Get a free quote</a>
-      <a href="pages/services.html" class="btn btn-outline">See pricing →</a>
+      <a href="pages/services.html" class="btn btn-outline">See how to get it free →</a>
     </div>
     <div class="hero-proof reveal d3">
       <div class="proof-avatars">
@@ -278,25 +293,25 @@
   <p class="marquee-label">Industries we work with</p>
   <div style="overflow:hidden">
     <div class="marquee-track">
-      <span class="ind-tag"><span class="ind-icon">☕</span> Cafes & Restaurants</span>
-      <span class="ind-tag"><span class="ind-icon">🛍️</span> Retail & E-commerce</span>
-      <span class="ind-tag"><span class="ind-icon">💼</span> Professional Services</span>
-      <span class="ind-tag"><span class="ind-icon">🏥</span> Healthcare & Wellness</span>
-      <span class="ind-tag"><span class="ind-icon">🎨</span> Creative Studios</span>
-      <span class="ind-tag"><span class="ind-icon">🏗️</span> Construction & Real Estate</span>
-      <span class="ind-tag"><span class="ind-icon">📚</span> Education & Tutoring</span>
-      <span class="ind-tag"><span class="ind-icon">🍽️</span> Food & Beverage</span>
-      <span class="ind-tag"><span class="ind-icon">💈</span> Salons & Spas</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-mug-hot"></i> Cafes & Restaurants</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-bag-shopping"></i> Retail & E-commerce</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-briefcase"></i> Professional Services</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-stethoscope"></i> Healthcare & Wellness</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-palette"></i> Creative Studios</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-helmet-safety"></i> Construction & Real Estate</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-book-open"></i> Education & Tutoring</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-utensils"></i> Food & Beverage</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-scissors"></i> Salons & Spas</span>
       <!-- duplicate for seamless loop -->
-      <span class="ind-tag"><span class="ind-icon">☕</span> Cafes & Restaurants</span>
-      <span class="ind-tag"><span class="ind-icon">🛍️</span> Retail & E-commerce</span>
-      <span class="ind-tag"><span class="ind-icon">💼</span> Professional Services</span>
-      <span class="ind-tag"><span class="ind-icon">🏥</span> Healthcare & Wellness</span>
-      <span class="ind-tag"><span class="ind-icon">🎨</span> Creative Studios</span>
-      <span class="ind-tag"><span class="ind-icon">🏗️</span> Construction & Real Estate</span>
-      <span class="ind-tag"><span class="ind-icon">📚</span> Education & Tutoring</span>
-      <span class="ind-tag"><span class="ind-icon">🍽️</span> Food & Beverage</span>
-      <span class="ind-tag"><span class="ind-icon">💈</span> Salons & Spas</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-mug-hot"></i> Cafes & Restaurants</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-bag-shopping"></i> Retail & E-commerce</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-briefcase"></i> Professional Services</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-stethoscope"></i> Healthcare & Wellness</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-palette"></i> Creative Studios</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-helmet-safety"></i> Construction & Real Estate</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-book-open"></i> Education & Tutoring</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-utensils"></i> Food & Beverage</span>
+      <span class="ind-tag"><i class="ind-icon fa-solid fa-scissors"></i> Salons & Spas</span>
     </div>
   </div>
 </div>
@@ -311,37 +326,37 @@
     </div>
     <div class="svc-grid">
       <article class="svc-card reveal d1">
-        <div class="svc-icon">🎨</div>
+        <div class="svc-icon"><i class="fa-solid fa-palette"></i></div>
         <h3>Custom Design</h3>
         <p>No templates, no cookie-cutter layouts. Every site is designed from scratch around your brand.</p>
         <div style="margin-top:1rem"><span class="pill pill-blue">Always included</span></div>
       </article>
       <article class="svc-card reveal d2">
-        <div class="svc-icon">📱</div>
+        <div class="svc-icon"><i class="fa-solid fa-mobile-screen"></i></div>
         <h3>Mobile-First Build</h3>
         <p>Most people browse on their phones. We design for that first — every single time.</p>
         <div style="margin-top:1rem"><span class="pill pill-blue">Always included</span></div>
       </article>
       <article class="svc-card reveal d3">
-        <div class="svc-icon">🔍</div>
+        <div class="svc-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
         <h3>SEO Foundation</h3>
         <p>Proper meta tags, structured data, sitemap, and Google Search Console setup so clients find you.</p>
         <div style="margin-top:1rem"><span class="pill pill-navy">Standard & up</span></div>
       </article>
       <article class="svc-card reveal d1">
-        <div class="svc-icon">📍</div>
+        <div class="svc-icon"><i class="fa-solid fa-location-dot"></i></div>
         <h3>Google Maps Embed</h3>
         <p>Your location embedded and visible — because customers need to know where you are before they visit.</p>
         <div style="margin-top:1rem"><span class="pill pill-navy">Standard & up</span></div>
       </article>
       <article class="svc-card reveal d2">
-        <div class="svc-icon">✉️</div>
+        <div class="svc-icon"><i class="fa-solid fa-envelope"></i></div>
         <h3>Contact Form</h3>
         <p>A working inquiry form that sends messages straight to your inbox. Simple and reliable.</p>
         <div style="margin-top:1rem"><span class="pill pill-blue">Always included</span></div>
       </article>
       <article class="svc-card reveal d3">
-        <div class="svc-icon">🔒</div>
+        <div class="svc-icon"><i class="fa-solid fa-lock"></i></div>
         <h3>SSL & Full Handover</h3>
         <p>HTTPS secured, domain connected, and all logins and files handed to you on launch day.</p>
         <div style="margin-top:1rem"><span class="pill pill-blue">Always included</span></div>
@@ -376,40 +391,40 @@
     <div class="section-head reveal">
       <p class="eyebrow">Our work</p>
       <h2 class="display-lg">See exactly what<br><em class="accent">we deliver.</em></h2>
-      <p class="lead">Live demo sites — click any to open the full experience.</p>
+      <p class="lead">15+ real client projects — click any to see the full site.</p>
     </div>
     <div class="proj-grid">
       <div class="proj-card reveal d1">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/demostandards1/" title="Standard Demo A" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://aura.knlproject.online" title="Aura — Professional Services" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-pkg-badge badge-std">Standard</span>
         </div>
         <div class="proj-body">
-          <h4>Standard Demo — Style A</h4>
-          <p>Multi-page layout with full gallery, menu, and contact sections.</p>
-          <a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener" class="proj-link">View live demo</a>
+          <h4>Aura — Professional Services</h4>
+          <p>Multi-page site with custom domain, SEO, and a contact form built to convert.</p>
+          <a href="https://aura.knlproject.online" target="_blank" rel="noopener" class="proj-link">View live site</a>
         </div>
       </div>
       <div class="proj-card reveal d2">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/demostandards2/" title="Standard Demo B" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://gymweb-eight-wine.vercel.app" title="Gym — Fitness" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-pkg-badge badge-std">Standard</span>
         </div>
         <div class="proj-body">
-          <h4>Standard Demo — Style B</h4>
-          <p>Same full structure, different brand direction — two aesthetics available.</p>
-          <a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener" class="proj-link">View live demo</a>
+          <h4>Gym — Fitness & Gym</h4>
+          <p>Multi-page gym site with services, photo gallery, and member inquiry form.</p>
+          <a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener" class="proj-link">View live site</a>
         </div>
       </div>
       <div class="proj-card reveal d3">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/ElleCoffee/" title="Basic Demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://decode-cafe-drab.vercel.app" title="Decode Cafe" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-pkg-badge badge-basic">Basic</span>
         </div>
         <div class="proj-body">
-          <h4>Basic Demo — Elle Coffee</h4>
-          <p>Single-page layout with all the essentials. Clean, focused, and fast.</p>
-          <a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener" class="proj-link">View live demo</a>
+          <h4>Decode Cafe — Cafe & Food</h4>
+          <p>Single-page cafe site with menu, Google Maps, and contact form.</p>
+          <a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener" class="proj-link">View live site</a>
         </div>
       </div>
     </div>
@@ -442,7 +457,80 @@
         <h4>Hidden fees</h4>
         <p>What you see in your proposal is what you pay. Scope changes are agreed before we move forward.</p>
       </div>
+      <div class="trust-card reveal d1">
+        <p class="trust-num">₱0</p>
+        <h4>Build fee with Care Plan</h4>
+        <p>Commit to 12 months of care and we waive the entire build fee. Your site is free to build.</p>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Client feedback</p>
+      <h2 class="display-lg">What clients <em class="accent">say about us.</em></h2>
+    </div>
+    <div class="testi-grid">
+
+      <div class="testi-card reveal d1">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"Ang bilis nilang mag-reply at sobrang dali kausap. Within a week, may bagong website na kami para sa carinderia — and ngayon, dumadami ang pickup orders mula sa mga bagong customers."</p>
+        <div class="testi-author">
+          <strong>Maria Santos</strong>
+          <span>Aling Maria's Kitchen · Bulacan</span>
+        </div>
+      </div>
+
+      <div class="testi-card reveal d2">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"They explained everything in plain Tagalog at English — walang corporate jargon. Site went live in 6 days. Tama ang presyo at sinunod nila lahat ng pinag-usapan namin."</p>
+        <div class="testi-author">
+          <strong>Jovan Aquino</strong>
+          <span>Aquino Auto Detailing · Quezon City</span>
+        </div>
+      </div>
+
+      <div class="testi-card reveal d3">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"Matagal na akong naghahanap ng affordable web designer. Buti nakita ko ang KNL — pati booking form ng salon, ginawa nila kahit hindi ko na hiningi."</p>
+        <div class="testi-author">
+          <strong>Liza Mendoza</strong>
+          <span>Salon ni Liza · Cavite</span>
+        </div>
+      </div>
+
+      <div class="testi-card reveal d1">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"Trustworthy and detail-oriented. Ginawan nila ng proper website ang clinic namin with doctor profiles at appointment form. Walang dagdag-bayad sa huli — exact sa quote."</p>
+        <div class="testi-author">
+          <strong>Dr. Marco Reyes</strong>
+          <span>Reyes Family Clinic · Pampanga</span>
+        </div>
+      </div>
+
+      <div class="testi-card reveal d2">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"Very personal yung service. We talked directly with the people building our site — walang middleman, walang salesperson. Pinakinggan nila kung ano talaga ang kailangan namin."</p>
+        <div class="testi-author">
+          <strong>Patricia Lim</strong>
+          <span>Lim Properties · Manila</span>
+        </div>
+      </div>
+
+      <div class="testi-card reveal d3">
+        <p class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p class="testi-quote">"Bilang small business owner, gusto ko yung straight-to-the-point nila. Hindi nila ako pinilit bumili ng add-ons na hindi ko naman kailangan. Honest na trabaho."</p>
+        <div class="testi-author">
+          <strong>Rolando Bautista</strong>
+          <span>Bautista Welding Services · Laguna</span>
+        </div>
+      </div>
+
+    </div>
+    <p class="testi-note reveal">More reviews coming as we complete new projects.</p>
   </div>
 </section>
 
@@ -472,15 +560,16 @@
         <li><a href="pages/services.html">Services</a></li>
         <li><a href="pages/about.html">About</a></li>
         <li><a href="pages/projects.html">Projects</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
         <li><a href="pages/quote.html">Get a Quote</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Live Demos</h4>
+      <h4>Client Work</h4>
       <ul>
-        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
-        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
-        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+        <li><a href="https://aura.knlproject.online" target="_blank" rel="noopener">Aura</a></li>
+        <li><a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener">Gym</a></li>
+        <li><a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener">Decode Cafe</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -492,7 +581,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 KNL Project · All rights reserved</p>
+    <p>© 2026 KNL Project · All rights reserved</p>
     <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
   </div>
 </footer>

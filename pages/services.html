@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services & Pricing — KNL Project</title>
-  <meta name="description" content="KNL Project web design packages starting at PHP 15,000. Custom design, mobile-ready, SEO foundation, contact form. Standard package from PHP 22,000 with full features." />
+  <meta name="description" content="Get a professional website FREE with a 12-month Care Plan — starting at PHP 1,500/month. Or pay once from PHP 15,000. KNL Project, Philippines." />
   <meta name="keywords" content="web design pricing Philippines, website cost Philippines, web design packages Philippines" />
   <link rel="canonical" href="https://knlproject.online/pages/services.html" />
   <link rel="stylesheet" href="../css/global.css" />
@@ -111,8 +111,54 @@
     .cta-strip h2 { color: var(--white); margin-bottom: 0.75rem; }
     .cta-strip p { color: rgba(255,255,255,0.65); font-weight: 300; max-width: 440px; margin: 0 auto 2rem; font-size: 0.95rem; }
 
+    /* free bundle */
+    .free-bundle { padding: var(--section-v) 0; background: var(--bg-soft); }
+    .bundle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; margin-top: 3.5rem; }
+    .bundle-card { border-radius: var(--radius-lg); padding: 2.5rem 2.25rem; position: relative; transition: transform 0.25s, box-shadow 0.25s; }
+    .bundle-card:hover { transform: translateY(-4px); }
+    .bundle-card.bundle-basic { background: var(--white); border: 1.5px solid var(--border); }
+    .bundle-card.bundle-basic:hover { box-shadow: var(--shadow-md); }
+    .bundle-card.bundle-std { background: var(--navy); }
+    .bundle-badge-pop { position: absolute; top: -1px; right: 2rem; background: #2A7A50; color: var(--white); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.9rem; border-radius: 0 0 12px 12px; }
+    .bundle-name { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .bundle-card.bundle-basic .bundle-name { color: var(--navy); }
+    .bundle-card.bundle-std .bundle-name { color: var(--white); }
+    .bundle-original { font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .bundle-card.bundle-basic .bundle-original { color: var(--t-light); }
+    .bundle-card.bundle-std .bundle-original { color: rgba(255,255,255,0.38); }
+    .bundle-original del { text-decoration: line-through; }
+    .bundle-zero { font-family: var(--serif); font-size: 2.8rem; font-weight: 800; line-height: 1; margin-bottom: 0.3rem; }
+    .bundle-card.bundle-basic .bundle-zero { color: #2A7A50; }
+    .bundle-card.bundle-std .bundle-zero { color: #6FD9A0; }
+    .bundle-monthly { font-size: 0.9rem; font-weight: 500; margin-bottom: 0.75rem; }
+    .bundle-card.bundle-basic .bundle-monthly { color: var(--t-mid); }
+    .bundle-card.bundle-std .bundle-monthly { color: rgba(255,255,255,0.65); }
+    .bundle-total { font-size: 0.78rem; line-height: 1.65; padding: 0.8rem 1rem; border-radius: 10px; margin-bottom: 1.75rem; }
+    .bundle-card.bundle-basic .bundle-total { background: var(--bg); border: 1px solid var(--border); color: var(--t-mid); }
+    .bundle-card.bundle-std .bundle-total { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.55); }
+    .bundle-div { height: 1px; margin-bottom: 1.75rem; }
+    .bundle-card.bundle-basic .bundle-div { background: var(--border); }
+    .bundle-card.bundle-std .bundle-div { background: rgba(255,255,255,0.1); }
+    .bundle-card.bundle-basic .pkg-list li { color: var(--t-mid); }
+    .bundle-card.bundle-std .pkg-list li { color: rgba(255,255,255,0.75); }
+    .bundle-card.bundle-std .chk { color: var(--blue-light); }
+    .bundle-btn { display: block; text-align: center; border-radius: 50px; font-family: var(--sans); font-weight: 600; font-size: 0.9rem; padding: 0.88rem; transition: all 0.2s; cursor: pointer; text-decoration: none; }
+    .bundle-card.bundle-basic .bundle-btn { border: 1.5px solid #2A7A50; color: #2A7A50; background: transparent; }
+    .bundle-card.bundle-basic .bundle-btn:hover { background: #2A7A50; color: var(--white); }
+    .bundle-card.bundle-std .bundle-btn { background: var(--blue); color: var(--white); border: none; }
+    .bundle-card.bundle-std .bundle-btn:hover { background: var(--blue-mid); }
+    .bundle-compare { text-align: center; margin-top: 2.5rem; font-size: 0.84rem; color: var(--t-mid); line-height: 1.8; font-weight: 300; max-width: 580px; margin-left: auto; margin-right: auto; padding: 1.5rem 2rem; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+
+    /* care plan reference */
+    .care-ref { background: var(--white); padding: 1.5rem var(--gutter) 2.5rem; }
+    .care-ref-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; padding: 1.5rem 2rem; background: var(--bg-soft); border: 1.5px dashed var(--border-mid); border-radius: var(--radius-lg); }
+    .care-ref-text { font-size: 0.88rem; color: var(--t-mid); line-height: 1.7; font-weight: 300; }
+    .care-ref-text strong { color: var(--navy); font-weight: 600; }
+    .care-ref-link { font-size: 0.88rem; font-weight: 600; color: var(--blue); white-space: nowrap; border-bottom: 1px solid rgba(59,82,232,0.35); text-decoration: none; flex-shrink: 0; }
+
     @media (max-width: 900px) {
       .pkg-grid { grid-template-columns: 1fr; max-width: 520px; }
+      .bundle-grid { grid-template-columns: 1fr; max-width: 520px; }
       .terms-inner { grid-template-columns: 1fr 1fr; }
       .addons-grid { grid-template-columns: 1fr 1fr; }
       .intake-grid { grid-template-columns: 1fr 1fr; }
@@ -122,6 +168,7 @@
       .terms-inner { grid-template-columns: 1fr; }
       .addons-grid { grid-template-columns: 1fr; }
       .intake-grid { grid-template-columns: 1fr; }
+      .care-ref-inner { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
@@ -134,6 +181,7 @@
     <li><a href="services.html">Services</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html">Projects</a></li>
+    <li><a href="faq.html">FAQ</a></li>
     <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
   </ul>
   <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
@@ -153,17 +201,17 @@
 <section class="pkgs">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">Packages</p>
-      <h2 class="display-lg">Two packages.<br><em class="accent">One clear goal.</em></h2>
-      <p class="lead">Pick the package that fits your business. Both include everything you need to launch professionally.</p>
+      <p class="eyebrow">Pay Once</p>
+      <h2 class="display-lg">Pay once.<br><em class="accent">Own it forever.</em></h2>
+      <p class="lead">Prefer a one-time build with no ongoing commitment? Choose a package, pay upfront, and the site is yours.</p>
     </div>
     <div class="pkg-grid">
 
       <div class="pkg-card basic reveal">
         <p class="pkg-name">Basic Package</p>
         <p class="pkg-tagline">A clean, professional site to establish your business online — fast and focused.</p>
+        <p style="font-size:0.78rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.3rem">Starting at</p>
         <p class="pkg-price">PHP 15,000</p>
-        <p class="pkg-range">up to PHP 20,000 depending on scope</p>
         <div class="pkg-div"></div>
         <ul class="pkg-list">
           <li><span class="chk">✓</span> Custom design tailored to your brand</li>
@@ -184,8 +232,8 @@
         <span class="pkg-badge">Most Popular</span>
         <p class="pkg-name">Standard Package</p>
         <p class="pkg-tagline">Everything in Basic, plus the features that turn your website into a lead-generating machine.</p>
+        <p style="font-size:0.78rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:0.3rem">Starting at</p>
         <p class="pkg-price">PHP 22,000</p>
-        <p class="pkg-range">up to PHP 30,000 depending on scope</p>
         <div class="pkg-div"></div>
         <ul class="pkg-list">
           <li><span class="chk">✓</span> Everything in the Basic Package</li>
@@ -204,6 +252,57 @@
       </div>
 
     </div>
+  </div>
+</section>
+
+<!-- FREE BUNDLE -->
+<section class="free-bundle" id="free-bundle">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Or get it free</p>
+      <h2 class="display-lg">Or get your website <em class="accent">completely free.</em></h2>
+      <p class="lead">Commit to a 12-month Care Plan and we waive the entire build fee. You pay nothing upfront for the site itself. Market rate for this service runs PHP 3,000–10,000/month elsewhere. Ours starts at PHP 1,500.</p>
+    </div>
+    <div class="bundle-grid">
+
+      <div class="bundle-card bundle-basic reveal">
+        <span class="bundle-badge-pop">Most Popular</span>
+        <p class="bundle-name">Basic Website — FREE</p>
+        <p class="bundle-original"><del>PHP 15,000 build fee</del></p>
+        <p class="bundle-zero">PHP 0</p>
+        <p class="bundle-monthly">+ PHP 1,500/month <span style="font-weight:300;font-size:0.82rem">(Starter Care, 12-month minimum)</span></p>
+        <p class="bundle-total">PHP 18,000 over 12 months. Website included at no extra cost.</p>
+        <div class="bundle-div"></div>
+        <ul class="pkg-list" style="margin-bottom:2rem">
+          <li><span class="chk">✓</span> Everything in the Basic Package (4 pages, mobile-ready, SEO, contact form, SSL, full handover)</li>
+          <li><span class="chk">✓</span> 30 min/month content updates</li>
+          <li><span class="chk">✓</span> Monthly backup check</li>
+          <li><span class="chk">✓</span> Email support</li>
+          <li><span class="chk">✓</span> Cancel after 12 months, keep your site forever</li>
+        </ul>
+        <a href="quote.html" class="bundle-btn">Claim Free Basic Site</a>
+      </div>
+
+      <div class="bundle-card bundle-std reveal d1">
+        <p class="bundle-name">Standard Website — FREE</p>
+        <p class="bundle-original"><del>PHP 22,000 build fee</del></p>
+        <p class="bundle-zero">PHP 0</p>
+        <p class="bundle-monthly">+ PHP 2,500/month <span style="font-weight:300;font-size:0.82rem">(Growth Care, 12-month minimum)</span></p>
+        <p class="bundle-total">PHP 30,000 over 12 months. Website included at no extra cost.</p>
+        <div class="bundle-div"></div>
+        <ul class="pkg-list" style="margin-bottom:2rem">
+          <li><span class="chk">✓</span> Everything in the Standard Package (8 pages, gallery, SEO, Google Search Console, social integration)</li>
+          <li><span class="chk">✓</span> 1 hour/month of updates</li>
+          <li><span class="chk">✓</span> Priority 24-hour response</li>
+          <li><span class="chk">✓</span> Minor design adjustments</li>
+          <li><span class="chk">✓</span> Google Business profile updates</li>
+          <li><span class="chk">✓</span> Cancel after 12 months, keep your site forever</li>
+        </ul>
+        <a href="quote.html" class="bundle-btn">Claim Free Standard Site</a>
+      </div>
+
+    </div>
+    <p class="bundle-compare reveal">Not sure which path? The Free Bundle is better value long-term. Pay Once is better if you want zero ongoing commitment. Both options give you the same quality site.</p>
   </div>
 </section>
 
@@ -290,35 +389,43 @@
         <p class="addon-name">Logo Design</p>
         <p class="addon-price">PHP 2,000+</p>
         <p class="addon-desc">A clean, professional logo designed to match your site's identity and brand.</p>
+        <p style="font-size:0.76rem;color:var(--blue);margin-top:0.6rem;font-weight:500">→ Mention this when filling out your quote form.</p>
       </div>
       <div class="addon-card reveal d2">
         <p class="addon-name">Content Writing</p>
         <p class="addon-price">PHP 1,500+</p>
         <p class="addon-desc">Don't have copy ready? We'll write clear, professional page content for you.</p>
-      </div>
-      <div class="addon-card reveal d3">
-        <p class="addon-name">Monthly Maintenance</p>
-        <p class="addon-price">PHP 1,500/mo</p>
-        <p class="addon-desc">Content updates, minor edits, and technical checks on a monthly retainer.</p>
+        <p style="font-size:0.76rem;color:var(--blue);margin-top:0.6rem;font-weight:500">→ Mention this when filling out your quote form.</p>
       </div>
       <div class="addon-card reveal d1">
         <p class="addon-name">Extra Page</p>
         <p class="addon-price">PHP 1,500/page</p>
         <p class="addon-desc">Need more pages beyond your package? Add them at a flat rate per page.</p>
+        <p style="font-size:0.76rem;color:var(--blue);margin-top:0.6rem;font-weight:500">→ Mention this when filling out your quote form.</p>
       </div>
       <div class="addon-card reveal d2">
         <p class="addon-name">Booking Integration</p>
         <p class="addon-price">PHP 2,500+</p>
         <p class="addon-desc">Embed a booking or reservation system connected to your calendar.</p>
+        <p style="font-size:0.76rem;color:var(--blue);margin-top:0.6rem;font-weight:500">→ Mention this when filling out your quote form.</p>
       </div>
       <div class="addon-card reveal d3">
         <p class="addon-name">Rush Delivery</p>
         <p class="addon-price">PHP 2,000</p>
         <p class="addon-desc">Need it faster? Rush delivery gets your preview link in 3–4 business days.</p>
+        <p style="font-size:0.76rem;color:var(--blue);margin-top:0.6rem;font-weight:500">→ Mention this when filling out your quote form.</p>
       </div>
     </div>
   </div>
 </section>
+
+<!-- CARE PLAN REFERENCE -->
+<div class="care-ref">
+  <div class="care-ref-inner reveal">
+    <p class="care-ref-text"><strong>Care Plan details are included in both Free Bundles above.</strong> Need a standalone Care Plan for an existing site?</p>
+    <a href="quote.html" class="care-ref-link">Get in touch →</a>
+  </div>
+</div>
 
 <!-- WHAT WE NEED FROM YOU -->
 <section class="intake">
@@ -386,15 +493,16 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="faq.html">FAQ</a></li>
         <li><a href="quote.html">Get a Quote</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Live Demos</h4>
+      <h4>Client Work</h4>
       <ul>
-        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
-        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
-        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+        <li><a href="https://aura.knlproject.online" target="_blank" rel="noopener">Aura</a></li>
+        <li><a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener">Gym</a></li>
+        <li><a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener">Decode Cafe</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -406,7 +514,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 KNL Project · All rights reserved</p>
+    <p>© 2026 KNL Project · All rights reserved</p>
     <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
   </div>
 </footer>

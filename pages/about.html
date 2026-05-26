@@ -64,7 +64,7 @@
     .values-col { display: flex; flex-direction: column; gap: 1.25rem; padding-top: 0.5rem; }
     .value-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; display: flex; gap: 1.1rem; align-items: flex-start; transition: transform 0.2s, box-shadow 0.2s; }
     .value-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
-    .value-icon { width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; background: var(--bg-mid); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
+    .value-icon { width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; background: var(--bg-mid); display: flex; align-items: center; justify-content: center; font-size: 1rem; color: var(--blue); }
     .value-text h4 { font-family: var(--serif); font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 0.3rem; }
     .value-text p { font-size: 0.84rem; color: var(--t-mid); line-height: 1.7; font-weight: 300; }
 
@@ -103,6 +103,7 @@
     <li><a href="services.html">Services</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html">Projects</a></li>
+    <li><a href="faq.html">FAQ</a></li>
     <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
   </ul>
   <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
@@ -117,14 +118,10 @@
       <p class="eyebrow reveal">About us</p>
       <h1 class="display-xl reveal d1">Two people,<br>one <em class="accent">mission.</em></h1>
       <p class="lead reveal d2">We're KNL Project — a couple-run web design studio based in the Philippines, building professional websites for businesses that deserve a strong online presence.</p>
+      <p class="reveal d2" style="font-size:0.92rem;color:var(--t-mid);font-weight:300;max-width:480px;margin-top:1.25rem"><i class="fa-solid fa-circle-info" style="color:var(--blue);margin-right:6px"></i> Prefer no upfront cost? Get your site built <strong style="color:var(--navy);font-weight:700">free</strong> with a 12-month Care Plan — from <a href="services.html#free-bundle" style="color:var(--blue);font-weight:600;border-bottom:1px solid rgba(59,82,232,0.4)">PHP 1,500/month</a>.</p>
     </div>
     <div class="hero-visual reveal-right d2" aria-hidden="true">
       <div class="photo-frame">
-        <!--
-          TEAM PHOTO PLACEHOLDER
-          Replace this block with: 
-          Recommended: 600×680px, JPG or WebP
-        -->
         <img src="../images/us.png" alt="KNL Project team" />
       </div>
       <div class="vis-accent">
@@ -133,7 +130,7 @@
       </div>
       <div class="vis-float">
         <span class="vis-dot"></span>
-        <span class="vis-float-text">Based in Philippines 🇵🇭</span>
+        <span class="vis-float-text"><i class="fa-solid fa-location-dot" style="color:var(--blue);margin-right:4px"></i> Based in the Philippines</span>
       </div>
     </div>
   </div>
@@ -162,11 +159,11 @@
         </div>
       </div>
       <div class="values-col reveal d1">
-        <div class="value-card"><div class="value-icon">🤝</div><div class="value-text"><h4>Personal, always</h4><p>You deal with us directly — the people actually building your site. No account managers, no outsourcing.</p></div></div>
-        <div class="value-card"><div class="value-icon">⚡</div><div class="value-text"><h4>Fast & reliable</h4><p>7-day delivery from downpayment to preview link. We respect your time and stick to our commitments.</p></div></div>
-        <div class="value-card"><div class="value-icon">🎯</div><div class="value-text"><h4>Results-focused</h4><p>We build sites that do a job — attract customers, build trust, and represent your business well online.</p></div></div>
-        <div class="value-card"><div class="value-icon">📄</div><div class="value-text"><h4>Transparent pricing</h4><p>What you see in our rate sheet is what you pay. Scope changes are discussed and agreed before we move forward.</p></div></div>
-        <div class="value-card"><div class="value-icon">🔑</div><div class="value-text"><h4>You own everything</h4><p>Upon full payment, all files, logins, and assets are yours. We hand it all over with a clear document.</p></div></div>
+        <div class="value-card"><div class="value-icon"><i class="fa-solid fa-handshake"></i></div><div class="value-text"><h4>Personal, always</h4><p>You deal with us directly — the people actually building your site. No account managers, no outsourcing.</p></div></div>
+        <div class="value-card"><div class="value-icon"><i class="fa-solid fa-bolt"></i></div><div class="value-text"><h4>Fast & reliable</h4><p>7-day delivery from downpayment to preview link. We respect your time and stick to our commitments.</p></div></div>
+        <div class="value-card"><div class="value-icon"><i class="fa-solid fa-bullseye"></i></div><div class="value-text"><h4>Results-focused</h4><p>We build sites that do a job — attract customers, build trust, and represent your business well online.</p></div></div>
+        <div class="value-card"><div class="value-icon"><i class="fa-solid fa-file-lines"></i></div><div class="value-text"><h4>Transparent pricing</h4><p>What you see in our rate sheet is what you pay. Scope changes are discussed and agreed before we move forward.</p></div></div>
+        <div class="value-card"><div class="value-icon"><i class="fa-solid fa-key"></i></div><div class="value-text"><h4>You own everything</h4><p>Upon full payment, all files, logins, and assets are yours. We hand it all over with a clear document.</p></div></div>
       </div>
     </div>
   </div>
@@ -213,15 +210,16 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="faq.html">FAQ</a></li>
         <li><a href="quote.html">Get a Quote</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Live Demos</h4>
+      <h4>Client Work</h4>
       <ul>
-        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
-        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
-        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+        <li><a href="https://aura.knlproject.online" target="_blank" rel="noopener">Aura</a></li>
+        <li><a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener">Gym</a></li>
+        <li><a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener">Decode Cafe</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -233,7 +231,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 KNL Project · All rights reserved</p>
+    <p>© 2026 KNL Project · All rights reserved</p>
     <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
   </div>
 </footer>

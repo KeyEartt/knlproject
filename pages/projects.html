@@ -116,6 +116,7 @@
     <li><a href="services.html">Services</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="projects.html">Projects</a></li>
+    <li><a href="faq.html">FAQ</a></li>
     <li><a href="quote.html" class="nav-cta">Get a Quote</a></li>
   </ul>
   <button class="nav-hamburger" id="navBurger" aria-label="Open menu" aria-expanded="false">
@@ -131,10 +132,11 @@
       <h1 class="display-xl reveal d1">Projects we've<br><em class="accent">built.</em></h1>
       <p class="lead reveal d2">Every site we make is custom-designed from scratch. Browse our live demos and completed work below — click any to see the full site.</p>
       <div class="hero-stat-row reveal d3">
-        <div class="hero-stat"><strong>3+</strong><span>Live demos available</span></div>
+        <div class="hero-stat"><strong>15+</strong><span>Client projects</span></div>
         <div class="hero-stat"><strong>7</strong><span>Days avg. delivery</span></div>
         <div class="hero-stat"><strong>100%</strong><span>Custom, no templates</span></div>
       </div>
+      <p class="reveal d3" style="font-size:0.92rem;color:var(--t-mid);font-weight:300;max-width:520px;margin-top:1.75rem"><i class="fa-solid fa-circle-info" style="color:var(--blue);margin-right:6px"></i> Want a site like these for <strong style="color:var(--navy);font-weight:700">PHP 0 build fee</strong>? Our <a href="services.html#free-bundle" style="color:var(--blue);font-weight:600;border-bottom:1px solid rgba(59,82,232,0.4)">Free Bundle</a> includes the same quality — pay only PHP 1,500/month with a 12-month Care Plan.</p>
     </div>
   </div>
 </header>
@@ -146,7 +148,6 @@
     <button class="filter-btn active" data-filter="all">All</button>
     <button class="filter-btn" data-filter="standard">Standard</button>
     <button class="filter-btn" data-filter="basic">Basic</button>
-    <button class="filter-btn" data-filter="demo">Demo</button>
   </div>
 </div>
 
@@ -155,92 +156,304 @@
   <div class="wrap">
     <div class="projects-grid" id="projectsGrid">
 
-      <!-- ══════════════════════════════════════════════
-           PROJECT CARD TEMPLATE
-           To add a new project: copy one block below,
-           update data-tag, iframe/img src, badge, title,
-           description, tags, and link.
-           data-tag options: "standard", "basic", "demo"
-      ══════════════════════════════════════════════ -->
-
-      <!-- PROJECT 1 -->
+      <!-- PROJECT 1: Aura -->
       <div class="project-card reveal d1" data-tag="standard">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/demostandards1/" title="Standard Demo A" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://aura.knlproject.online" title="Aura" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-badge badge-standard">Standard</span>
         </div>
         <div class="project-body">
-          <h3>Standard</h3>
-          <p>Multi-page website with a full gallery, dedicated content sections, and a contact page. Designed for a cafe but adaptable for any service business.</p>
+          <h3>Aura — Professional Services</h3>
+          <p>A polished multi-page professional services site with custom domain, SEO foundation, and a contact form built to convert inquiries.</p>
           <div class="project-tags">
             <span class="project-tag">Multi-page</span>
-            <span class="project-tag">Gallery</span>
+            <span class="project-tag">Custom Domain</span>
             <span class="project-tag">SEO</span>
             <span class="project-tag">Contact Form</span>
           </div>
-          <a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener" class="project-link">View live site</a>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://aura.knlproject.online" target="_blank" rel="noopener" class="project-link">View live site</a>
         </div>
       </div>
 
-      <!-- PROJECT 2 -->
+      <!-- PROJECT 2: Salon -->
       <div class="project-card reveal d2" data-tag="standard">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/demostandards2/" title="Standard Demo B" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://salon-phi-two.vercel.app" title="Salon" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-badge badge-standard">Standard</span>
         </div>
         <div class="project-body">
-          <h3>Standard Demo</h3>
-          <p>Same full-featured Standard structure with a different brand direction — darker tones and a more editorial feel. Two aesthetics, same quality.</p>
+          <h3>Salon — Salon & Beauty</h3>
+          <p>A multi-page salon website with a services gallery, mobile-first layout, and a contact form designed for booking inquiries.</p>
           <div class="project-tags">
             <span class="project-tag">Multi-page</span>
-            <span class="project-tag">Dark Theme</span>
             <span class="project-tag">Gallery</span>
-            <span class="project-tag">SEO</span>
+            <span class="project-tag">Mobile-first</span>
+            <span class="project-tag">Contact Form</span>
           </div>
-          <a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener" class="project-link">View live site</a>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://salon-phi-two.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
         </div>
       </div>
 
-      <!-- PROJECT 3 -->
-      <div class="project-card reveal d3" data-tag="basic demo">
+      <!-- PROJECT 3: Prioskin -->
+      <div class="project-card reveal d3" data-tag="standard">
         <div class="proj-thumb">
-          <iframe src="https://preselle.github.io/ElleCoffee/" title="Elle Coffee Basic Demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://prioskin.vercel.app" title="Prioskin" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Prioskin — Skincare & Wellness</h3>
+          <p>A polished multi-page skincare brand site with a dedicated services page, SEO optimization, and contact form integration.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Services Page</span>
+            <span class="project-tag">SEO</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://prioskin.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 4: Realtor -->
+      <div class="project-card reveal d1" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://realtor-swart-delta.vercel.app" title="Realtor" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Realtor — Real Estate</h3>
+          <p>A full-featured real estate site with property listings, SEO foundation, and a professional inquiry form to capture leads.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Listings</span>
+            <span class="project-tag">SEO</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://realtor-swart-delta.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 5: Vet Clinic -->
+      <div class="project-card reveal d2" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://vet-vert.vercel.app" title="Vet Clinic" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Vet Clinic — Veterinary Services</h3>
+          <p>A multi-page veterinary clinic site with services detail, Google Maps integration, and a contact form for appointment inquiries.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Services</span>
+            <span class="project-tag">Google Maps</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://vet-vert.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 6: Solar Installation -->
+      <div class="project-card reveal d3" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://solar-installation-five.vercel.app" title="Solar Installation" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Solar Installation — Solar & Energy</h3>
+          <p>A professional multi-page solar company site with services breakdown, SEO, and a quote request form to capture leads.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Services Page</span>
+            <span class="project-tag">SEO</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://solar-installation-five.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 7: Staycation -->
+      <div class="project-card reveal d1" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://staycation-d3vt.vercel.app" title="Staycation" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Staycation — Accommodation & Rental</h3>
+          <p>A multi-page staycation site with an image gallery, clear booking CTA, and a mobile-first layout built for direct inquiries.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Gallery</span>
+            <span class="project-tag">Booking CTA</span>
+            <span class="project-tag">Mobile-first</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://staycation-d3vt.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 8: Car Detailing -->
+      <div class="project-card reveal d2" data-tag="basic">
+        <div class="proj-thumb">
+          <iframe src="https://cardetailing-iota.vercel.app" title="Car Detailing" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-badge badge-basic">Basic</span>
         </div>
         <div class="project-body">
-          <h3>Elle Coffee — Basic Demo</h3>
-          <p>A focused single-page website with all essentials: hero, menu, about, location, and contact. Clean, fast-loading, and mobile-optimized.</p>
+          <h3>Car Detailing — Automotive Services</h3>
+          <p>A focused single-page car detailing site with a services list, contact form, and a mobile-first build that loads fast on any device.</p>
           <div class="project-tags">
             <span class="project-tag">Single-page</span>
+            <span class="project-tag">Services</span>
+            <span class="project-tag">Contact Form</span>
             <span class="project-tag">Mobile-first</span>
-            <span class="project-tag">Fast load</span>
           </div>
-          <a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener" class="project-link">View live site</a>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://cardetailing-iota.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
         </div>
       </div>
 
-      <!-- PROJECT 4 -->
-      <div class="project-card reveal d1" data-tag="standard">
+      <!-- PROJECT 9: Airbnb Rental -->
+      <div class="project-card reveal d3" data-tag="basic">
         <div class="proj-thumb">
-          <iframe src="https://keyeartt.github.io/Bacolor-Family-Clinic/" title="Standard Demo" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <iframe src="https://airbnb-orpin-sigma.vercel.app" title="Airbnb Rental" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-basic">Basic</span>
+        </div>
+        <div class="project-body">
+          <h3>Airbnb Rental — Short-term Rental</h3>
+          <p>A single-page rental listing with a photo gallery, clear contact form, and mobile-optimized layout for guest inquiries.</p>
+          <div class="project-tags">
+            <span class="project-tag">Single-page</span>
+            <span class="project-tag">Gallery</span>
+            <span class="project-tag">Contact Form</span>
+            <span class="project-tag">Mobile-first</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://airbnb-orpin-sigma.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 10: Laundry Shop -->
+      <div class="project-card reveal d1" data-tag="basic">
+        <div class="proj-thumb">
+          <iframe src="https://laundry-lyart.vercel.app" title="Laundry Shop" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-basic">Basic</span>
+        </div>
+        <div class="project-body">
+          <h3>Laundry Shop — Laundry Services</h3>
+          <p>A single-page laundry business site with a pricing table, Google Maps embed, and contact form to drive local customer walk-ins.</p>
+          <div class="project-tags">
+            <span class="project-tag">Single-page</span>
+            <span class="project-tag">Pricing</span>
+            <span class="project-tag">Google Maps</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://laundry-lyart.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 11: Gym -->
+      <div class="project-card reveal d2" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://gymweb-eight-wine.vercel.app" title="Gym" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
           <span class="proj-badge badge-standard">Standard</span>
         </div>
         <div class="project-body">
-          <h3>Standard Demo</h3>
-          <p>A multi-page clinic website with dedicated sections for services, doctor profiles, patient information, and a contact page. Designed to provide clear, accessible information, improve patient trust, and make appointment booking and communication simple and efficient.</p>          <div class="project-tags">
-            <span class="project-tag">Single Page</span>
+          <h3>Gym — Fitness & Gym</h3>
+          <p>A multi-page gym website featuring membership services, a photo gallery of the facility, and a contact form for new member inquiries.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
             <span class="project-tag">Services</span>
-            <span class="project-tag">SEO</span>
+            <span class="project-tag">Gallery</span>
             <span class="project-tag">Contact Form</span>
           </div>
-          <a href="https://keyeartt.github.io/Bacolor-Family-Clinic/" target="_blank" rel="noopener" class="project-link">View live site</a>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
         </div>
       </div>
 
-      <!-- COMING SOON PLACEHOLDER — remove once you have more projects -->
-      <div class="coming-soon" id="comingSoon">
-        <h4>More projects coming soon</h4>
-        <p>We're currently building more work to showcase here. Every new client project gets added to this page. <a href="quote.html" style="color:var(--blue);font-weight:600">Get a quote</a> and yours could be next.</p>
+      <!-- PROJECT 12: Decode Cafe -->
+      <div class="project-card reveal d3" data-tag="basic">
+        <div class="proj-thumb">
+          <iframe src="https://decode-cafe-drab.vercel.app" title="Decode Cafe" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-basic">Basic</span>
+        </div>
+        <div class="project-body">
+          <h3>Decode Cafe — Cafe & Food</h3>
+          <p>A single-page cafe site with a menu section, Google Maps embed, and a contact form — everything a local cafe needs to be found online.</p>
+          <div class="project-tags">
+            <span class="project-tag">Single-page</span>
+            <span class="project-tag">Menu</span>
+            <span class="project-tag">Google Maps</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 13: Zingh Laundry -->
+      <div class="project-card reveal d1" data-tag="basic">
+        <div class="proj-thumb">
+          <iframe src="https://zinghlaundry.vercel.app" title="Zingh Laundry" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-basic">Basic</span>
+        </div>
+        <div class="project-body">
+          <h3>Zingh Laundry — Laundry Services</h3>
+          <p>A clean single-page laundry site with pricing, a contact form, and a mobile-first build optimized for customers on the go.</p>
+          <div class="project-tags">
+            <span class="project-tag">Single-page</span>
+            <span class="project-tag">Pricing</span>
+            <span class="project-tag">Contact Form</span>
+            <span class="project-tag">Mobile-first</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://zinghlaundry.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 14: Staycation Opal -->
+      <div class="project-card reveal d2" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://staycation-opal.vercel.app" title="Staycation Opal" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Staycation Opal — Accommodation & Rental</h3>
+          <p>A multi-page staycation site with a gallery, booking CTA, and SEO optimization to attract guests searching for local short-term stays.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Gallery</span>
+            <span class="project-tag">Booking CTA</span>
+            <span class="project-tag">SEO</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://staycation-opal.vercel.app" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 15: Bacolor Family Clinic -->
+      <div class="project-card reveal d3" data-tag="standard">
+        <div class="proj-thumb">
+          <iframe src="https://keyeartt.github.io/Bacolor-Family-Clinic/" title="Bacolor Family Clinic" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <span class="proj-badge badge-standard">Standard</span>
+        </div>
+        <div class="project-body">
+          <h3>Bacolor Family Clinic — Healthcare & Clinic</h3>
+          <p>A multi-page clinic website featuring doctor profiles, a services overview, and a contact form — built to build patient trust online.</p>
+          <div class="project-tags">
+            <span class="project-tag">Multi-page</span>
+            <span class="project-tag">Doctor Profiles</span>
+            <span class="project-tag">Services</span>
+            <span class="project-tag">Contact Form</span>
+          </div>
+          <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--t-light);margin-bottom:0.5rem;display:block">Client Work</span>
+          <a href="https://keyeartt.github.io/Bacolor-Family-Clinic/" target="_blank" rel="noopener" class="project-link">View live site</a>
+        </div>
       </div>
 
     </div>
@@ -273,15 +486,16 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
+        <li><a href="faq.html">FAQ</a></li>
         <li><a href="quote.html">Get a Quote</a></li>
       </ul>
     </div>
     <div class="footer-col">
-      <h4>Live Demos</h4>
+      <h4>Client Work</h4>
       <ul>
-        <li><a href="https://preselle.github.io/demostandards1/" target="_blank" rel="noopener">Standard A</a></li>
-        <li><a href="https://preselle.github.io/demostandards2/" target="_blank" rel="noopener">Standard B</a></li>
-        <li><a href="https://preselle.github.io/ElleCoffee/" target="_blank" rel="noopener">Basic Demo</a></li>
+        <li><a href="https://aura.knlproject.online" target="_blank" rel="noopener">Aura</a></li>
+        <li><a href="https://gymweb-eight-wine.vercel.app" target="_blank" rel="noopener">Gym</a></li>
+        <li><a href="https://decode-cafe-drab.vercel.app" target="_blank" rel="noopener">Decode Cafe</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -293,7 +507,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 KNL Project · All rights reserved</p>
+    <p>© 2026 KNL Project · All rights reserved</p>
     <a href="mailto:kiertlorencequimno@gmail.com">kiertlorencequimno@gmail.com</a>
   </div>
 </footer>
@@ -304,7 +518,6 @@
   const filterBtns = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.project-card');
   const emptyState = document.getElementById('emptyState');
-  const comingSoon = document.getElementById('comingSoon');
 
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -318,8 +531,6 @@
         card.style.display = show ? '' : 'none';
         if (show) visible++;
       });
-      // hide coming soon when filtering
-      comingSoon.style.display = (filter === 'all') ? '' : 'none';
       emptyState.style.display = (visible === 0 && filter !== 'all') ? 'block' : 'none';
     });
   });
